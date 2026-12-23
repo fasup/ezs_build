@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:icon="@drawable/ezs_ic_theme" android:id="@+id/menu_theme" android:orderInCategory="0" android:title="@string/menu_theme" app:showAsAction="always" />
+    <item android:icon="@drawable/ic_baseline_bluetooth_audio_24" android:id="@id/menu_devices" android:orderInCategory="1" android:title="@string/menu_devices" app:showAsAction="ifRoom" />
+    <item android:id="@id/menu_devices2" android:orderInCategory="2" android:title="@string/menu_devices" app:showAsAction="never" />
+    <item android:enabled="false" android:id="@id/menu_disconnect" android:orderInCategory="3" android:title="@string/menu_disconnect" app:showAsAction="never" />
+    <item android:id="@id/menu_language" android:orderInCategory="4" android:title="@string/menu_language" app:showAsAction="never" />
+    <item android:id="@+id/menu_about" android:orderInCategory="5" android:title="@string/menu_about" app:showAsAction="never" />
+    <item android:id="@id/menu_quit" android:orderInCategory="6" android:title="@string/menu_quit" app:showAsAction="never" />
+</menu>

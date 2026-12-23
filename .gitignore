@@ -1,0 +1,20 @@
+# Build toolchains & large binaries (>100MB GitHub limit)
+tools/
+car/android-all.jar
+car/r8.jar
+car/aar/
+car/lib/
+car/x/
+car/classes/
+car/dexout/
+ui_src/classes/
+ui_src/dexout/
+car/prog.jar
+car/r8out.zip
+car/map.txt
+
+# Intermediate build outputs
+out/build/
+ezs_drl_unsigned.apk
+MGe_*.apk
+*.idsig

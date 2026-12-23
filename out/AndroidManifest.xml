@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="34" android:compileSdkVersionCodename="14" package="com.mge.ev" platformBuildVersionCode="34" platformBuildVersionName="14">
+    <uses-permission android:name="android.permission.BLUETOOTH_SCAN"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="android.permission.BLUETOOTH"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_ADMIN"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT"/>
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS"/>
+    <application android:allowBackup="true" android:appComponentFactory="androidx.core.app.CoreComponentFactory" android:extractNativeLibs="false" android:icon="@mipmap/ic_launcher" android:label="@string/app_name" android:roundIcon="@mipmap/ic_launcher_round" android:supportsRtl="true" android:theme="@style/AppTheme.NoActionBar">
+        <activity android:name="com.mg.zs.mgzsev.softwareVersion"/>
+        <activity android:name="com.mg.zs.mgzsev.diagnostic"/>
+        <activity android:name="com.mg.zs.mgzsev.streaming"/>
+        <activity android:exported="false" android:name="com.mg.zs.mgzsev.CustomDashActivity" android:theme="@style/AppTheme.NoActionBar"/>
+        <activity android:name="com.mg.zs.mgzsev.sohHistory"/>
+        <activity android:exported="true" android:name="com.mg.zs.mgzsev.MainActivity" android:screenOrientation="user" android:theme="@style/AppTheme.NoActionBar">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboardHidden|orientation" android:label="@string/sel_devices" android:name="com.mg.zs.mgzsev.frmObdBtDevices"/>
+        <activity android:excludeFromRecents="true" android:exported="false" android:name="com.mg.zs.mgzsev.RestartActivity" android:noHistory="true" android:process=":restart" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <service android:exported="false" android:foregroundServiceType="connectedDevice" android:name="com.mg.zs.mgzsev.KeepAliveService" android:stopWithTask="true"/>
+        <provider android:authorities="com.mge.ev.logs" android:exported="false" android:grantUriPermissions="true" android:name="com.mg.zs.mgzsev.LogProvider"/>
+        <service android:name="com.mg.zs.mgzsev.car.EzsCarService" android:exported="true">
+            <intent-filter>
+                <action android:name="androidx.car.app.CarAppService"/>
+                <category android:name="androidx.car.app.category.IOT"/>
+            </intent-filter>
+        </service>
+        <meta-data android:name="com.google.android.gms.car.application" android:resource="@xml/automotive_app_desc"/>
+        <meta-data android:name="androidx.car.app.minCarApiLevel" android:value="1"/>
+    </application>
+</manifest>

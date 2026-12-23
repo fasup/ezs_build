@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/ezs_bg" android:layout_width="match_parent" android:layout_height="match_parent" android:keepScreenOn="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Modern MGe Header Bar -->
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@color/ezs_bg" android:paddingLeft="14.0dp" android:paddingTop="12.0dp" android:paddingRight="14.0dp" android:paddingBottom="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="20.0sp" android:textColor="@color/ezs_text" android:gravity="center" android:id="@+id/ezs_sub_back" android:background="@drawable/ezs_bg_card" android:layout_width="44.0dp" android:layout_height="42.0dp" android:text="←" android:clickable="true" android:focusable="true" />
+        <TextView android:textSize="20.0sp" android:textStyle="bold" android:textColor="@color/ezs_text" android:id="@id/textView" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="12.0dp" android:text="@string/lb_Streaming" android:fontFamily="sans-serif-medium" />
+        <TextView android:textSize="12.5sp" android:textColor="@color/ezs_accent" android:background="@drawable/ezs_bg_pill_mint" android:paddingLeft="10.0dp" android:paddingTop="4.0dp" android:paddingRight="10.0dp" android:paddingBottom="4.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/ezs_stream_live" android:fontFamily="sans-serif-medium" />
+    </LinearLayout>
+
+    <!-- Modern Segmented Pill Tab Bar (Controls TabHost below) -->
+    <LinearLayout android:orientation="horizontal" android:background="@drawable/ezs_bg_segment" android:padding="4.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="14.0dp" android:layout_marginRight="14.0dp" android:layout_marginBottom="10.0dp">
+        <TextView android:textSize="13.5sp" android:textColor="#ffffff" android:gravity="center" android:id="@+id/ezs_st_tab0" android:background="@drawable/ezs_drl_btn_off" android:layout_width="0.0dp" android:layout_height="38.0dp" android:layout_weight="1.0" android:text="@string/ezs_tab_general" android:maxLines="1" android:ellipsize="end" android:fontFamily="sans-serif-medium" android:clickable="true" android:focusable="true" />
+        <TextView android:textSize="13.5sp" android:textColor="@color/ezs_muted" android:gravity="center" android:id="@+id/ezs_st_tab1" android:background="@drawable/ezs_drl_btn_idle" android:layout_width="0.0dp" android:layout_height="38.0dp" android:layout_weight="1.0" android:layout_marginStart="3.0dp" android:text="@string/ezs_tab_battery" android:maxLines="1" android:ellipsize="end" android:fontFamily="sans-serif-medium" android:clickable="true" android:focusable="true" />
+        <TextView android:textSize="13.5sp" android:textColor="@color/ezs_muted" android:gravity="center" android:id="@+id/ezs_st_tab2" android:background="@drawable/ezs_drl_btn_idle" android:layout_width="0.0dp" android:layout_height="38.0dp" android:layout_weight="1.0" android:layout_marginStart="3.0dp" android:text="@string/ezs_tab_dcdc" android:maxLines="1" android:ellipsize="end" android:fontFamily="sans-serif-medium" android:clickable="true" android:focusable="true" />
+        <TextView android:textSize="13.5sp" android:textColor="@color/ezs_muted" android:gravity="center" android:id="@+id/ezs_st_tab3" android:background="@drawable/ezs_drl_btn_idle" android:layout_width="0.0dp" android:layout_height="38.0dp" android:layout_weight="1.0" android:layout_marginStart="3.0dp" android:text="@string/ezs_tab_tpms" android:maxLines="1" android:ellipsize="end" android:fontFamily="sans-serif-medium" android:clickable="true" android:focusable="true" />
+    </LinearLayout>
+
+    <TabHost android:id="@id/tabhostStream" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+            <TabWidget android:id="@android:id/tabs" android:visibility="gone" android:layout_width="match_parent" android:layout_height="0.0dp" />
+            <FrameLayout android:id="@android:id/tabcontent" android:layout_width="match_parent" android:layout_height="match_parent">
+                <LinearLayout android:orientation="vertical" android:id="@id/tab1" android:background="@color/ezs_bg" android:layout_width="match_parent" android:layout_height="match_parent">
+                    <ListView android:id="@id/listViewGeneral" android:background="@android:color/transparent" android:paddingLeft="14.0dp" android:paddingRight="14.0dp" android:paddingBottom="18.0dp" android:clipToPadding="false" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent" android:divider="@android:color/transparent" android:dividerHeight="8.0dp" android:listSelector="@android:color/transparent" android:choiceMode="singleChoice" />
+                </LinearLayout>
+                <LinearLayout android:orientation="vertical" android:id="@id/tab2" android:background="@color/ezs_bg" android:layout_width="match_parent" android:layout_height="match_parent">
+                    <ListView android:id="@id/listViewBattery" android:background="@android:color/transparent" android:paddingLeft="14.0dp" android:paddingRight="14.0dp" android:paddingBottom="18.0dp" android:clipToPadding="false" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent" android:divider="@android:color/transparent" android:dividerHeight="8.0dp" android:listSelector="@android:color/transparent" android:choiceMode="singleChoice" />
+                </LinearLayout>
+                <LinearLayout android:orientation="vertical" android:id="@id/tab3" android:background="@color/ezs_bg" android:layout_width="match_parent" android:layout_height="match_parent">
+                    <ListView android:id="@id/listViewDCDC" android:background="@android:color/transparent" android:paddingLeft="14.0dp" android:paddingRight="14.0dp" android:paddingBottom="18.0dp" android:clipToPadding="false" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent" android:divider="@android:color/transparent" android:dividerHeight="8.0dp" android:listSelector="@android:color/transparent" android:choiceMode="singleChoice" />
+                </LinearLayout>
+                <!-- Modern Vector Car 4-Wheel TPMS Tab -->
+                <ScrollView android:id="@id/tab4" android:background="@color/ezs_bg" android:paddingLeft="14.0dp" android:paddingRight="14.0dp" android:layout_width="match_parent" android:layout_height="match_parent">
+                    <LinearLayout android:orientation="vertical" android:background="@drawable/ezs_bg_card" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                            <!-- Left Wheels -->
+                            <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                                <LinearLayout android:gravity="center" android:orientation="vertical" android:background="@drawable/ezs_bg_soft" android:padding="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                                    <TextView android:textSize="13.5sp" android:textColor="@color/ezs_muted" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/ezs_home_wheel_fl" android:fontFamily="sans-serif-medium" />
+                                    <TextView android:textSize="22.0sp" android:textStyle="bold" android:textColor="@color/ezs_text" android:id="@id/pFL" android:tag="ex:tire_p" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="-- psi" android:fontFamily="sans-serif-medium" />
+                                    <TextView android:textSize="14.5sp" android:textColor="@color/ezs_accent" android:id="@id/tFL" android:tag="ex:tire_t" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:text="-- °C" />
+                                </LinearLayout>
+                                <LinearLayout android:gravity="center" android:orientation="vertical" android:background="@drawable/ezs_bg_soft" android:padding="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14.0dp">
+                                    <TextView android:textSize="13.5sp" android:textColor="@color/ezs_muted" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/ezs_home_wheel_rl" android:fontFamily="sans-serif-medium" />
+                                    <TextView android:textSize="22.0sp" android:textStyle="bold" android:textColor="@color/ezs_text" android:id="@id/pRL" android:tag="ex:tire_p" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="-- psi" android:fontFamily="sans-serif-medium" />
+                                    <TextView android:textSize="14.5sp" android:textColor="@color/ezs_accent" android:id="@id/tRL" android:tag="ex:tire_t" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:text="-- °C" />
+                                </LinearLayout>
+                            </LinearLayout>
+
+                            <!-- Center Clean Vector Car -->
+                            <ImageView android:id="@id/picEZS" android:layout_width="86.0dp" android:layout_height="156.0dp" android:layout_marginLeft="10.0dp" android:layout_marginRight="10.0dp" android:src="@drawable/ezs_car_tpms" android:scaleType="fitCenter" />
+
+                            <!-- Right Wheels -->
+                            <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                                <LinearLayout android:gravity="center" android:orientation="vertical" android:background="@drawable/ezs_bg_soft" android:padding="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                                    <TextView android:textSize="13.5sp" android:textColor="@color/ezs_muted" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/ezs_home_wheel_fr" android:fontFamily="sans-serif-medium" />
+                                    <TextView android:textSize="22.0sp" android:textStyle="bold" android:textColor="@color/ezs_text" android:id="@id/pFR" android:tag="ex:tire_p" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="-- psi" android:fontFamily="sans-serif-medium" />
+                                    <TextView android:textSize="14.5sp" android:textColor="@color/ezs_accent" android:id="@id/tFR" android:tag="ex:tire_t" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:text="-- °C" />
+                                </LinearLayout>
+                                <LinearLayout android:gravity="center" android:orientation="vertical" android:background="@drawable/ezs_bg_soft" android:padding="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14.0dp">
+                                    <TextView android:textSize="13.5sp" android:textColor="@color/ezs_muted" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/ezs_home_wheel_rr" android:fontFamily="sans-serif-medium" />
+                                    <TextView android:textSize="22.0sp" android:textStyle="bold" android:textColor="@color/ezs_text" android:id="@id/pRR" android:tag="ex:tire_p" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="-- psi" android:fontFamily="sans-serif-medium" />
+                                    <TextView android:textSize="14.5sp" android:textColor="@color/ezs_accent" android:id="@id/tRR" android:tag="ex:tire_t" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:text="-- °C" />
+                                </LinearLayout>
+                            </LinearLayout>
+                        </LinearLayout>
+                    </LinearLayout>
+                </ScrollView>
+            </FrameLayout>
+        </LinearLayout>
+    </TabHost>
+</LinearLayout>
