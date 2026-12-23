@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="backgroundcolor">#0c1417</color>
+    <color name="base">#2dd4bf</color>
+    <color name="colorAccent">#2dd4bf</color>
+    <color name="colorPrimary">#0c1417</color>
+    <color name="colorPrimaryDark">#091012</color>
+    <color name="ezs_accent">#2dd4bf</color>
+    <color name="ezs_amber_text">#fcd34d</color>
+    <color name="ezs_bg">#0c1417</color>
+    <color name="ezs_border">#23353c</color>
+    <color name="ezs_danger_text">#fca5a5</color>
+    <color name="ezs_muted">#8aa3ab</color>
+    <color name="ezs_soft">#bdd0d6</color>
+    <color name="ezs_surface">#142024</color>
+    <color name="ezs_surface_alt">#1b2a30</color>
+    <color name="ezs_text">#ebf4f5</color>
+    <color name="ezs_tint_red">#f87171</color>
+    <color name="ezs_tint_mint">#2dd4bf</color>
+    <color name="ezs_tint_blue">#60a5fa</color>
+</resources>

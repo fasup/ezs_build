@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:height="40.0dp" android:width="40.0dp" android:drawable="@drawable/ezs_icon_blue" />
+    <item android:gravity="center" android:height="22.0dp" android:width="22.0dp" android:drawable="@drawable/ezs_ic_history" />
+</layer-list>

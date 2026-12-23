@@ -1,0 +1,633 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="Dash03Cell01">Battery</string>
+    <string name="Dash03Cell02">Power</string>
+    <string name="Dash03Cell03">Air</string>
+    <string name="Dash03Cell04">Voltage</string>
+    <string name="Dash03Cell05">Current</string>
+    <string name="Dash03Cell06">Cell Min</string>
+    <string name="Dash03Cell07">Batt Temp</string>
+    <string name="Dash03Cell08">HV Coolant</string>
+    <string name="Dash03Cell09">Coolant</string>
+    <string name="Dash03Cell10">Motor</string>
+    <string name="Dash03Cell11">Drive</string>
+    <string name="Dash03Cell12">Outdoor</string>
+    <string name="Dash03TextView01">--.-</string>
+    <string name="Dash03TextView02">---.-</string>
+    <string name="Dash03TextView03">-.-</string>
+    <string name="Dash03TextView04">---.-</string>
+    <string name="Dash03TextView05">--</string>
+    <string name="Dash03TextView06">--</string>
+    <string name="Dash03TextView07">--</string>
+    <string name="Dash03TextView08">--</string>
+    <string name="Dash03TextView09">--</string>
+    <string name="Dash03TextView10">--</string>
+    <string name="Dash03TextView11">--</string>
+    <string name="Dash03TextView12">--</string>
+    <string name="TirePress">--.-</string>
+    <string name="TireTemp">--</string>
+    <string name="a">A</string>
+    <string name="abc_action_bar_home_description">Navigate home</string>
+    <string name="abc_action_bar_up_description">Navigate up</string>
+    <string name="abc_action_menu_overflow_description">More options</string>
+    <string name="abc_action_mode_done">Done</string>
+    <string name="abc_activity_chooser_view_see_all">See all</string>
+    <string name="abc_activitychooserview_choose_application">Choose an app</string>
+    <string name="abc_capital_off">OFF</string>
+    <string name="abc_capital_on">ON</string>
+    <string name="abc_menu_alt_shortcut_label">Alt+</string>
+    <string name="abc_menu_ctrl_shortcut_label">Ctrl+</string>
+    <string name="abc_menu_delete_shortcut_label">delete</string>
+    <string name="abc_menu_enter_shortcut_label">enter</string>
+    <string name="abc_menu_function_shortcut_label">Function+</string>
+    <string name="abc_menu_meta_shortcut_label">Meta+</string>
+    <string name="abc_menu_shift_shortcut_label">Shift+</string>
+    <string name="abc_menu_space_shortcut_label">space</string>
+    <string name="abc_menu_sym_shortcut_label">Sym+</string>
+    <string name="abc_prepend_shortcut_label">Menu+</string>
+    <string name="abc_search_hint">Search…</string>
+    <string name="abc_searchview_description_clear">Clear query</string>
+    <string name="abc_searchview_description_query">Search query</string>
+    <string name="abc_searchview_description_search">Search</string>
+    <string name="abc_searchview_description_submit">Submit query</string>
+    <string name="abc_searchview_description_voice">Voice search</string>
+    <string name="abc_shareactionprovider_share_with">Share with</string>
+    <string name="abc_shareactionprovider_share_with_application">Share with %s</string>
+    <string name="abc_toolbar_collapse_description">Collapse</string>
+    <string name="action_settings">Settings</string>
+    <string name="app_name">MGe</string>
+    <string name="app_version">"MGe v1.0.0
+2026-12-23"</string>
+    <string name="appbar_scrolling_view_behavior">com.google.android.material.appbar.AppBarLayout$ScrollingViewBehavior</string>
+    <string name="battery">Battery (%)</string>
+    <string name="bottom_sheet_behavior">com.google.android.material.bottomsheet.BottomSheetBehavior</string>
+    <string name="bottomsheet_action_expand_halfway">Expand halfway</string>
+    <string name="bt_not_available">not available</string>
+    <string name="btn_Export">Export</string>
+    <string name="btn_Refresh">Refresh</string>
+    <string name="btn_Torque">Torque App</string>
+    <string name="btn_app">App</string>
+    <string name="btn_configuration">TPMS Configuration</string>
+    <string name="btn_dashborad">Dashboard</string>
+    <string name="btn_data">Data</string>
+    <string name="btn_diagnostic">Diagnostic</string>
+    <string name="btn_drl_off">OFF</string>
+    <string name="btn_drl_on">ON</string>
+    <string name="btn_open">Open</string>
+    <string name="btn_soh">SoH History</string>
+    <string name="btn_streaming">Streaming</string>
+    <string name="c">°C</string>
+    <string name="character_counter_content_description">Characters entered %1$d of %2$d</string>
+    <string name="character_counter_overflowed_content_description">Character limit exceeded %1$d of %2$d</string>
+    <string name="character_counter_pattern">%1$d/%2$d</string>
+    <string name="chip_text">Chip text</string>
+    <string name="clear_text_end_icon_content_description">Clear text</string>
+    <string name="connected_status">no devices</string>
+    <string name="device_connecting">connecting…</string>
+    <string name="device_scanning">scanning</string>
+    <string name="error_icon_content_description">Error</string>
+    <string name="exposed_dropdown_menu_content_description">Show dropdown menu</string>
+    <string name="fab_transformation_scrim_behavior">com.google.android.material.transformation.FabTransformationScrimBehavior</string>
+    <string name="fab_transformation_sheet_behavior">com.google.android.material.transformation.FabTransformationSheetBehavior</string>
+    <string name="firmware_label">Firmware Version</string>
+    <string name="first_fragment_label">First Fragment</string>
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="hello_first_fragment">Hello first fragment</string>
+    <string name="hello_second_fragment">Hello second fragment. Arg: %1$s</string>
+    <string name="hello_world">Hello Square World!</string>
+    <string name="help_title">help</string>
+    <string name="hide_bottom_view_on_scroll_behavior">com.google.android.material.behavior.HideBottomViewOnScrollBehavior</string>
+    <string name="icon_content_description">Dialog Icon</string>
+    <string name="input_command">input</string>
+    <string name="item_view_role_description">Tab</string>
+    <string name="kw">kW</string>
+    <string name="lb_100">100.00%</string>
+    <string name="lb_Configuration">TPMS Configuration</string>
+    <string name="lb_DRL">Daytime Running Lights</string>
+    <string name="lb_DRL_Land">Day Time Running Light</string>
+    <string name="lb_Diagnostic">Error Code</string>
+    <string name="lb_Streaming">Streaming Data</string>
+    <string name="lb_Torque">Torque Pro</string>
+    <string name="lb_batt">--</string>
+    <string name="lb_batt_name">Soc</string>
+    <string name="lb_batt_name2">Soc (%)</string>
+    <string name="lb_batttemp">29</string>
+    <string name="lb_batttemp_name">Battery</string>
+    <string name="lb_blank">-</string>
+    <string name="lb_eff">---</string>
+    <string name="lb_eff_name">Eff</string>
+    <string name="lb_eff_unit">Wh/km</string>
+    <string name="lb_function_header">Special Functions</string>
+    <string name="lb_model">Model : Unknown</string>
+    <string name="lb_motor">46</string>
+    <string name="lb_motor_name">Motor</string>
+    <string name="lb_outside">30</string>
+    <string name="lb_outside_name">Outside</string>
+    <string name="lb_outside_name2">Outside (°c)</string>
+    <string name="lb_power_name">Power</string>
+    <string name="lb_power_unit">kW</string>
+    <string name="lb_soctrip">0</string>
+    <string name="lb_soctrip_name">Consumption</string>
+    <string name="material_clock_display_divider">:</string>
+    <string name="material_clock_toggle_content_description">Select AM or PM</string>
+    <string name="material_hour_selection">Select hour</string>
+    <string name="material_hour_suffix">"%1$s o'clock"</string>
+    <string name="material_minute_selection">Select minutes</string>
+    <string name="material_minute_suffix">%1$s minutes</string>
+    <string name="material_slider_range_end">Range end,</string>
+    <string name="material_slider_range_start">Range start,</string>
+    <string name="material_timepicker_am">AM</string>
+    <string name="material_timepicker_clock_mode_description">Switch to clock mode for the time input.</string>
+    <string name="material_timepicker_hour">Hour</string>
+    <string name="material_timepicker_minute">Minute</string>
+    <string name="material_timepicker_pm">PM</string>
+    <string name="material_timepicker_select_time">Select time</string>
+    <string name="material_timepicker_text_input_mode_description">Switch to text input mode for the time input.</string>
+    <string name="menu_devices">Devices</string>
+    <string name="menu_disconnect">Disconnect</string>
+    <string name="menu_quit">Quit</string>
+    <string name="mtrl_badge_numberless_content_description">New notification</string>
+    <string name="mtrl_chip_close_icon_content_description">Remove %1$s</string>
+    <string name="mtrl_exceed_max_badge_number_content_description">More than %1$d new notifications</string>
+    <string name="mtrl_exceed_max_badge_number_suffix">%1$d%2$s</string>
+    <string name="mtrl_picker_a11y_next_month">Change to next month</string>
+    <string name="mtrl_picker_a11y_prev_month">Change to previous month</string>
+    <string name="mtrl_picker_announce_current_selection">Current selection: %1$s</string>
+    <string name="mtrl_picker_cancel">@android:string/cancel</string>
+    <string name="mtrl_picker_confirm">@android:string/ok</string>
+    <string name="mtrl_picker_date_header_selected">%1$s</string>
+    <string name="mtrl_picker_date_header_title">Select Date</string>
+    <string name="mtrl_picker_date_header_unselected">Selected date</string>
+    <string name="mtrl_picker_day_of_week_column_header">Column of days: %1$s</string>
+    <string name="mtrl_picker_invalid_format">Invalid format.</string>
+    <string name="mtrl_picker_invalid_format_example">Example: %1$s</string>
+    <string name="mtrl_picker_invalid_format_use">Use: %1$s</string>
+    <string name="mtrl_picker_invalid_range">Invalid range.</string>
+    <string name="mtrl_picker_navigate_to_year_description">Navigate to year %1$s</string>
+    <string name="mtrl_picker_out_of_range">Out of range: %1$s</string>
+    <string name="mtrl_picker_range_header_only_end_selected">Start date – %1$s</string>
+    <string name="mtrl_picker_range_header_only_start_selected">%1$s – End date</string>
+    <string name="mtrl_picker_range_header_selected">%1$s – %2$s</string>
+    <string name="mtrl_picker_range_header_title">Select Range</string>
+    <string name="mtrl_picker_range_header_unselected">Start date – End date</string>
+    <string name="mtrl_picker_save">Save</string>
+    <string name="mtrl_picker_text_input_date_hint">Date</string>
+    <string name="mtrl_picker_text_input_date_range_end_hint">End date</string>
+    <string name="mtrl_picker_text_input_date_range_start_hint">Start date</string>
+    <string name="mtrl_picker_text_input_day_abbr">d</string>
+    <string name="mtrl_picker_text_input_month_abbr">m</string>
+    <string name="mtrl_picker_text_input_year_abbr">y</string>
+    <string name="mtrl_picker_toggle_to_calendar_input_mode">Switch to calendar input mode</string>
+    <string name="mtrl_picker_toggle_to_day_selection">Tap to switch to selecting a day</string>
+    <string name="mtrl_picker_toggle_to_text_input_mode">Switch to text input mode</string>
+    <string name="mtrl_picker_toggle_to_year_selection">Tap to switch to selecting a year</string>
+    <string name="nav_app_bar_navigate_up_description">Navigate up</string>
+    <string name="nav_app_bar_open_drawer_description">Open navigation drawer</string>
+    <string name="next">Next</string>
+    <string name="no_device_found">no device</string>
+    <string name="none_paired">none paired</string>
+    <string name="obd_cmds_cmd">cmd</string>
+    <string name="obd_cmds_detail">detail</string>
+    <string name="obd_cmds_formula">formula</string>
+    <string name="obd_cmds_return">return</string>
+    <string name="obd_cmds_unit">unit</string>
+    <string name="obd_commands">OBDII cmd</string>
+    <string name="obd_protocol">OBDII protocol</string>
+    <string name="password_toggle_content_description">Show password</string>
+    <string name="path_password_eye">M12,4.5C7,4.5 2.73,7.61 1,12c1.73,4.39 6,7.5 11,7.5s9.27,-3.11 11,-7.5c-1.73,-4.39 -6,-7.5 -11,-7.5zM12,17c-2.76,0 -5,-2.24 -5,-5s2.24,-5 5,-5 5,2.24 5,5 -2.24,5 -5,5zM12,9c-1.66,0 -3,1.34 -3,3s1.34,3 3,3 3,-1.34 3,-3 -1.34,-3 -3,-3z</string>
+    <string name="path_password_eye_mask_strike_through">M2,4.27 L19.73,22 L22.27,19.46 L4.54,1.73 L4.54,1 L23,1 L23,23 L1,23 L1,4.27 Z</string>
+    <string name="path_password_eye_mask_visible">M2,4.27 L2,4.27 L4.54,1.73 L4.54,1.73 L4.54,1 L23,1 L23,23 L1,23 L1,4.27 Z</string>
+    <string name="path_password_strike_through">M3.27,4.27 L19.74,20.74</string>
+    <string name="percent">%</string>
+    <string name="please_input_cmd">input cmd</string>
+    <string name="previous">Previous</string>
+    <string name="psi">psi</string>
+    <string name="response_message">response message</string>
+    <string name="scan_device_btn">scan device</string>
+    <string name="search_menu_title">Search</string>
+    <string name="second_fragment_label">Second Fragment</string>
+    <string name="sel_devices">devices</string>
+    <string name="send_command">send</string>
+    <string name="sohHistory_label">State Of Health</string>
+    <string name="status_bar_notification_info_overflow">999+</string>
+    <string name="stop_scan_btn">stop</string>
+    <string name="str_model_ep2020">Model : EP 2020</string>
+    <string name="str_model_none">Model : None</string>
+    <string name="str_model_unknown">Model : Unknown</string>
+    <string name="str_model_zs2019">Model : ZS EV 2019</string>
+    <string name="str_model_zs2022">Model : ZS EV 2022</string>
+    <string name="supported_pids">support PIDs</string>
+    <string name="temperature">Temperature (°c)</string>
+    <string name="title_activity_main2">MainActivity2</string>
+    <string name="title_other_devices">other</string>
+    <string name="title_paired_devices">paired</string>
+    <string name="txt_date">10/10/2019</string>
+    <string name="txt_odo">999999 km</string>
+    <string name="v">V</string>
+    <string name="ws_action_drawer_content_description">Action drawer</string>
+    <string name="ws_navigation_drawer_content_description">Navigation drawer</string>
+    <string name="ezs_before_clear">before clear</string>
+    <string name="ezs_bt_paired">Paired</string>
+    <string name="ezs_bt_title">Bluetooth Devices</string>
+    <string name="ezs_cancel">Cancel</string>
+    <string name="ezs_cell_diff">Cell Diff</string>
+    <string name="ezs_cell_max">Cell Max</string>
+    <string name="ezs_clear">Clear codes</string>
+    <string name="ezs_clear_msg">Sends Clear DTC (14 FF FF FF) to all 22 modules. The stored fault history and freeze-frame data are erased. If a fault is still present, its code will come back. Do this with the car switched on and parked. The current list is saved to History first. After clearing, tap Scan to read the codes again.</string>
+    <string name="ezs_clear_title">Clear all error codes?</string>
+    <string name="ezs_clear_yes">Clear</string>
+    <string name="ezs_close">Close</string>
+    <string name="ezs_comp">A/C Comp</string>
+    <string name="ezs_conn_bt">Connecting to OBD adapter</string>
+    <string name="ezs_conn_bt_off">Bluetooth is off</string>
+    <string name="ezs_conn_car">Talking to the car</string>
+    <string name="ezs_conn_elm">Setting up OBD adapter</string>
+    <string name="ezs_conn_retry_now">Reconnecting</string>
+    <string name="ezs_conn_try">try</string>
+    <string name="ezs_conn_wait_lost">Link lost - retry in %d s</string>
+    <string name="ezs_conn_wait_none">OBD not found (car off / too far) - retry in %d s</string>
+    <string name="ezs_diag_sub">Read and clear fault codes</string>
+    <string name="ezs_drl_note">The lights turn back on when you exit the app or the connection drops.</string>
+    <string name="ezs_drl_off">● DRL OFF</string>
+    <string name="ezs_drl_on">● DRL ON</string>
+    <string name="ezs_drl_sub">Controlled through the BCM</string>
+    <string name="ezs_drl_unknown">● DRL —</string>
+    <string name="ezs_evap">Evap</string>
+    <string name="ezs_ex_air_comp_kpa">Refrigerant pressure in the A/C system. Depends on whether the A/C is running and on the outside temperature. Useful to compare over time when you suspect a refrigerant leak.</string>
+    <string name="ezs_ex_air_comp_kw">Electrical power used by the A/C compressor. 0 means the compressor is off. Higher when cooling hard on a hot day.</string>
+    <string name="ezs_ex_bat_coolant_temp_c">"Coolant temperature in the battery cooling loop. Normally close to the battery temperature.
+
+Good: 15–35 °C
+Warm: 35–45 °C
+Hot: over 45 °C
+
+General EV guidance, not MG specifications."</string>
+    <string name="ezs_ex_bat_soc" formatted="false">"Charge as calculated by the battery management system. Usually a little different from the dashboard figure, because the dashboard keeps a margin at the top and bottom.
+
+Typical daily use: 20–80%
+Low: below 10%
+
+General EV guidance, not MG specifications."</string>
+    <string name="ezs_ex_batt_temp">"Temperature of the high-voltage battery. Affects power and charging speed.
+
+Good: 15–35 °C
+Warm: 35–45 °C (DC fast charging may slow down)
+Hot: over 45 °C — let the car rest
+Cold: below 0 °C — less power and slower charging
+
+General EV guidance, not MG specifications."</string>
+    <string name="ezs_ex_battery_a">Current flowing in or out of the battery. Same sign as Power: negative means the car is drawing from the battery.</string>
+    <string name="ezs_ex_battery_kw">"Power flowing in or out of the high-voltage battery (voltage × current). A negative value while parked with the car on means the car is drawing power.
+
+No fixed normal range: it depends on driving, A/C and charging."</string>
+    <string name="ezs_ex_battery_temp_c">"Temperature of the high-voltage battery. Affects power and charging speed.
+
+Good: 15–35 °C
+Warm: 35–45 °C (DC fast charging may slow down)
+Hot: over 45 °C — let the car rest
+Cold: below 0 °C — less power and slower charging
+
+General EV guidance, not MG specifications."</string>
+    <string name="ezs_ex_battery_v">Total voltage of the high-voltage pack. It rises and falls with charge and load, so on its own it says little about battery health — look at Cell Diff for that.</string>
+    <string name="ezs_ex_bms_voltage_v">High-voltage battery voltage as measured by the DC-DC. Should be close to the BMS reading; a large difference can mean a faulty sensor.</string>
+    <string name="ezs_ex_c_battery_temp_c">"Coolant temperature in the battery cooling loop. Normally close to the battery temperature.
+
+Good: 15–35 °C
+Warm: 35–45 °C
+Hot: over 45 °C
+
+General EV guidance, not MG specifications."</string>
+    <string name="ezs_ex_cell_diff">"Highest cell minus lowest cell. Shows how evenly the cells are balanced. Lower is better.
+
+Good: under 20 mV
+Watch: 20–50 mV
+High: over 50 mV — have it checked
+
+LFP cells read close together in the middle of the charge range; near full or near empty the difference can rise normally. Compare readings taken at a similar charge.
+
+General EV guidance, not MG specifications."</string>
+    <string name="ezs_ex_cell_max">"Voltage of the highest cell in the pack. Your cells read about 3.3 V at 77% charge, which points to LFP cells, so these ranges are for LFP.
+
+Typical: 3.0–3.6 V
+High: above 3.6 V (end of charging)
+Too high: above 3.65 V
+
+General EV guidance, not MG specifications."</string>
+    <string name="ezs_ex_cell_max_volt_v">"Voltage of the highest cell in the pack. Your cells read about 3.3 V at 77% charge, which points to LFP cells, so these ranges are for LFP.
+
+Typical: 3.0–3.6 V
+High: above 3.6 V (end of charging)
+Too high: above 3.65 V
+
+General EV guidance, not MG specifications."</string>
+    <string name="ezs_ex_cell_min">"Voltage of the lowest cell in the pack. This cell decides when the car runs out of range. Ranges are for LFP cells.
+
+Typical: 3.0–3.6 V
+Low: below 3.0 V (nearly empty)
+Too low: below 2.8 V
+
+General EV guidance, not MG specifications."</string>
+    <string name="ezs_ex_cell_min_volt_v">"Voltage of the lowest cell in the pack. This cell decides when the car runs out of range. Ranges are for LFP cells.
+
+Typical: 3.0–3.6 V
+Low: below 3.0 V (nearly empty)
+Too low: below 2.8 V
+
+General EV guidance, not MG specifications."</string>
+    <string name="ezs_ex_cmu_c">"Three temperature sensors in each battery module. Compare modules: one clearly hotter than the others is worth watching.
+
+Good: 15–35 °C
+Hot: over 45 °C
+
+General EV guidance, not MG specifications."</string>
+    <string name="ezs_ex_cmu_v">"The battery is split into 9 modules (CMU). Each row shows two cell voltages from that module. Compare modules with each other: one that reads clearly lower than the rest is worth watching.
+
+Typical (LFP): 3.0–3.6 V
+
+General EV guidance, not MG specifications."</string>
+    <string name="ezs_ex_comp_pressure">Refrigerant pressure in the A/C system. Depends on whether the A/C is running and on the outside temperature. Useful to compare over time when you suspect a refrigerant leak.</string>
+    <string name="ezs_ex_coolant">Coolant temperature in the motor and inverter loop, separate from the battery loop. No reliable limit is known for this car. \"-\" means the car does not send this value; MG EP may use a different read command from ZS EV.</string>
+    <string name="ezs_ex_coolant_temp_c">Coolant temperature in the motor and inverter loop, separate from the battery loop. No reliable limit is known for this car. \"-\" means the car does not send this value; MG EP may use a different read command from ZS EV.</string>
+    <string name="ezs_ex_current">Current flowing in or out of the battery. Same sign as Power: negative means the car is drawing from the battery.</string>
+    <string name="ezs_ex_current_a">Current flowing in or out of the battery. Same sign as Power: negative means the car is drawing from the battery.</string>
+    <string name="ezs_ex_dc_temp_c">Temperature of the DC-DC converter. Rises with a heavy 12 V load.</string>
+    <string name="ezs_ex_drive_temp">Temperature of the inverter that turns battery power into motor power. Rises under heavy load. No reliable limit is known for this car. \"-\" means the car does not send this value.</string>
+    <string name="ezs_ex_drive_temp_c">Temperature of the inverter that turns battery power into motor power. Rises under heavy load. No reliable limit is known for this car. \"-\" means the car does not send this value.</string>
+    <string name="ezs_ex_drl">Daytime running lights, read live from the body control module (BCM). Green dot = DRL on, red dot = DRL off. This is what the BCM is driving right now, so it also catches the lights coming back on by themselves. Grey dot = no fresh reading in the last 15 s (not connected, or a page is busy reading other values). It cannot tell whether a lamp is broken.</string>
+    <string name="ezs_ex_eff">Energy used per kilometre (Wh/km), calculated by the app from battery power and speed, only above 3 km/h. Lower is better; it changes with speed, A/C and road.</string>
+    <string name="ezs_ex_evap">Temperature of the A/C evaporator, the cold coil inside the car. Lower is colder. If it does not drop with the A/C on, the A/C may not be working fully.</string>
+    <string name="ezs_ex_hv_coolant">"Coolant temperature in the battery cooling loop. Normally close to the battery temperature.
+
+Good: 15–35 °C
+Warm: 35–45 °C
+Hot: over 45 °C
+
+General EV guidance, not MG specifications."</string>
+    <string name="ezs_ex_hv_current_a">Current the DC-DC draws from the high-voltage battery.</string>
+    <string name="ezs_ex_hv_voltage_v">High-voltage input to the DC-DC.</string>
+    <string name="ezs_ex_insulation">"Resistance between the high-voltage system and the car body. Higher is safer; a low value means current is leaking to the body.
+
+Good: over 1,000 kΩ
+Check: 200–1,000 kΩ
+Low: under about 200 kΩ (500 Ω per volt at 400 V) — see a dealer
+
+8191 is most likely the highest value the sensor can report, which means very good insulation.
+
+General EV guidance, not MG specifications."</string>
+    <string name="ezs_ex_load">How hard the DC-DC is working, as a percentage of its maximum output.</string>
+    <string name="ezs_ex_lv_current_a">Current the DC-DC supplies to the 12 V system: lights, fans, A/C blower, audio and so on.</string>
+    <string name="ezs_ex_lv_output_w">Power the DC-DC converter delivers from the high-voltage battery to the 12 V system.</string>
+    <string name="ezs_ex_lv_setpoint_v">The 12 V voltage the DC-DC is aiming for.</string>
+    <string name="ezs_ex_lv_voltage_v">"Voltage of the 12 V system with the car on, while the DC-DC charges the 12 V battery.
+
+Normal (car on): 13.0–14.8 V
+Low: below 13 V
+Very low: below 12 V
+
+With the car off, a 12 V battery below about 12.2 V is getting weak.
+
+General EV guidance, not MG specifications."</string>
+    <string name="ezs_ex_max_min_volt_v">"Highest cell minus lowest cell, in volts (0.020 V = 20 mV). Lower is better.
+
+Good: under 0.020 V
+Watch: 0.020–0.050 V
+High: over 0.050 V — have it checked
+
+General EV guidance, not MG specifications."</string>
+    <string name="ezs_ex_mod_bcm">"Lights, locks, wipers and other body functions. The DRL switch works through this module.
+
+In this list: \"Not response\" means the module did not answer (car off, or the module is not fitted). The number in brackets is how many entries were read. Status: [Current] active now, [Pending] seen but not confirmed, [Past] happened earlier, [Aging] fading out. No codes is normal."</string>
+    <string name="ezs_ex_mod_bms">"Monitors the high-voltage battery: cell voltages, temperatures, SoC and SoH.
+
+In this list: \"Not response\" means the module did not answer (car off, or the module is not fitted). The number in brackets is how many entries were read. Status: [Current] active now, [Pending] seen but not confirmed, [Past] happened earlier, [Aging] fading out. No codes is normal."</string>
+    <string name="ezs_ex_mod_dcdc">"Converts high-voltage battery power to 12 V and charges the 12 V battery.
+
+In this list: \"Not response\" means the module did not answer (car off, or the module is not fitted). The number in brackets is how many entries were read. Status: [Current] active now, [Pending] seen but not confirmed, [Past] happened earlier, [Aging] fading out. No codes is normal."</string>
+    <string name="ezs_ex_mod_epb">"Electric parking brake.
+
+In this list: \"Not response\" means the module did not answer (car off, or the module is not fitted). The number in brackets is how many entries were read. Status: [Current] active now, [Pending] seen but not confirmed, [Past] happened earlier, [Aging] fading out. No codes is normal."</string>
+    <string name="ezs_ex_mod_eps">"Electric power steering.
+
+In this list: \"Not response\" means the module did not answer (car off, or the module is not fitted). The number in brackets is how many entries were read. Status: [Current] active now, [Pending] seen but not confirmed, [Past] happened earlier, [Aging] fading out. No codes is normal."</string>
+    <string name="ezs_ex_mod_escl">"Electronic steering column lock.
+
+In this list: \"Not response\" means the module did not answer (car off, or the module is not fitted). The number in brackets is how many entries were read. Status: [Current] active now, [Pending] seen but not confirmed, [Past] happened earlier, [Aging] fading out. No codes is normal."</string>
+    <string name="ezs_ex_mod_evcc">"Talks to the charger through the charge port.
+
+In this list: \"Not response\" means the module did not answer (car off, or the module is not fitted). The number in brackets is how many entries were read. Status: [Current] active now, [Pending] seen but not confirmed, [Past] happened earlier, [Aging] fading out. No codes is normal."</string>
+    <string name="ezs_ex_mod_fdr">"Front radar for adaptive cruise and emergency braking.
+
+In this list: \"Not response\" means the module did not answer (car off, or the module is not fitted). The number in brackets is how many entries were read. Status: [Current] active now, [Pending] seen but not confirmed, [Past] happened earlier, [Aging] fading out. No codes is normal."</string>
+    <string name="ezs_ex_mod_ficm">"Centre screen and audio.
+
+In this list: \"Not response\" means the module did not answer (car off, or the module is not fitted). The number in brackets is how many entries were read. Status: [Current] active now, [Pending] seen but not confirmed, [Past] happened earlier, [Aging] fading out. No codes is normal."</string>
+    <string name="ezs_ex_mod_fvcm">"Front camera for lane and driver-assist features.
+
+In this list: \"Not response\" means the module did not answer (car off, or the module is not fitted). The number in brackets is how many entries were read. Status: [Current] active now, [Pending] seen but not confirmed, [Past] happened earlier, [Aging] fading out. No codes is normal."</string>
+    <string name="ezs_ex_mod_gw">"Links the car's networks together. The app also reads the car model from here.
+
+In this list: \"Not response\" means the module did not answer (car off, or the module is not fitted). The number in brackets is how many entries were read. Status: [Current] active now, [Pending] seen but not confirmed, [Past] happened earlier, [Aging] fading out. No codes is normal."</string>
+    <string name="ezs_ex_mod_hvac">"Air conditioning and heating.
+
+In this list: \"Not response\" means the module did not answer (car off, or the module is not fitted). The number in brackets is how many entries were read. Status: [Current] active now, [Pending] seen but not confirmed, [Past] happened earlier, [Aging] fading out. No codes is normal."</string>
+    <string name="ezs_ex_mod_ipk">"The instrument cluster. Also stores the odometer.
+
+In this list: \"Not response\" means the module did not answer (car off, or the module is not fitted). The number in brackets is how many entries were read. Status: [Current] active now, [Pending] seen but not confirmed, [Past] happened earlier, [Aging] fading out. No codes is normal."</string>
+    <string name="ezs_ex_mod_peps">"Keyless entry and push-button start.
+
+In this list: \"Not response\" means the module did not answer (car off, or the module is not fitted). The number in brackets is how many entries were read. Status: [Current] active now, [Pending] seen but not confirmed, [Past] happened earlier, [Aging] fading out. No codes is normal."</string>
+    <string name="ezs_ex_mod_rda">"Rear radar for blind-spot warning.
+
+In this list: \"Not response\" means the module did not answer (car off, or the module is not fitted). The number in brackets is how many entries were read. Status: [Current] active now, [Pending] seen but not confirmed, [Past] happened earlier, [Aging] fading out. No codes is normal."</string>
+    <string name="ezs_ex_mod_scs_abs">"Anti-lock brakes and stability control.
+
+In this list: \"Not response\" means the module did not answer (car off, or the module is not fitted). The number in brackets is how many entries were read. Status: [Current] active now, [Pending] seen but not confirmed, [Past] happened earlier, [Aging] fading out. No codes is normal."</string>
+    <string name="ezs_ex_mod_scu">"The gear selector (P, R, N, D).
+
+In this list: \"Not response\" means the module did not answer (car off, or the module is not fitted). The number in brackets is how many entries were read. Status: [Current] active now, [Pending] seen but not confirmed, [Past] happened earlier, [Aging] fading out. No codes is normal."</string>
+    <string name="ezs_ex_mod_sdm">"Controls the airbags and seat-belt pretensioners.
+
+In this list: \"Not response\" means the module did not answer (car off, or the module is not fitted). The number in brackets is how many entries were read. Status: [Current] active now, [Pending] seen but not confirmed, [Past] happened earlier, [Aging] fading out. No codes is normal."</string>
+    <string name="ezs_ex_mod_tbox">"4G connection for the MG app and remote services.
+
+In this list: \"Not response\" means the module did not answer (car off, or the module is not fitted). The number in brackets is how many entries were read. Status: [Current] active now, [Pending] seen but not confirmed, [Past] happened earlier, [Aging] fading out. No codes is normal."</string>
+    <string name="ezs_ex_mod_tc">"Controls the drive motor.
+
+In this list: \"Not response\" means the module did not answer (car off, or the module is not fitted). The number in brackets is how many entries were read. Status: [Current] active now, [Pending] seen but not confirmed, [Past] happened earlier, [Aging] fading out. No codes is normal."</string>
+    <string name="ezs_ex_mod_tpms">"Tyre pressure monitoring.
+
+In this list: \"Not response\" means the module did not answer (car off, or the module is not fitted). The number in brackets is how many entries were read. Status: [Current] active now, [Pending] seen but not confirmed, [Past] happened earlier, [Aging] fading out. No codes is normal."</string>
+    <string name="ezs_ex_mod_vcu">"Main controller for driving and charging. Most live values come from here.
+
+In this list: \"Not response\" means the module did not answer (car off, or the module is not fitted). The number in brackets is how many entries were read. Status: [Current] active now, [Pending] seen but not confirmed, [Past] happened earlier, [Aging] fading out. No codes is normal."</string>
+    <string name="ezs_ex_motor_power_kw">Calculated by the app from motor speed × torque, not read from the car.</string>
+    <string name="ezs_ex_motor_speed_rpm">Revolutions per minute of the drive motor. Can be negative when it turns the other way.</string>
+    <string name="ezs_ex_motor_temp">Temperature of the drive motor. Rises with fast driving or long climbs. No reliable limit is known for this car; if the instrument cluster shows a warning, stop and let it cool. \"-\" means the car does not send this value.</string>
+    <string name="ezs_ex_motor_temp_c">Temperature of the drive motor. Rises with fast driving or long climbs. No reliable limit is known for this car; if the instrument cluster shows a warning, stop and let it cool. \"-\" means the car does not send this value.</string>
+    <string name="ezs_ex_motor_torque_nm">Torque from the drive motor. Negative usually means regenerative braking, when the motor charges the battery.</string>
+    <string name="ezs_ex_none">There is no description for this value yet.</string>
+    <string name="ezs_ex_outdoor">"Air temperature outside the car, from the car's own sensor. Use it to tell whether the battery is warm because of the weather or because of use."</string>
+    <string name="ezs_ex_outside_temp_c">"Air temperature outside the car, from the car's own sensor. Use it to tell whether the battery is warm because of the weather or because of use."</string>
+    <string name="ezs_ex_plug">Raw number the car reports about the charging cable. The meaning of each number has not been confirmed.</string>
+    <string name="ezs_ex_power">"Power flowing in or out of the high-voltage battery (voltage × current). A negative value while parked with the car on means the car is drawing power.
+
+No fixed normal range: it depends on driving, A/C and charging."</string>
+    <string name="ezs_ex_resistance_ohm">"Resistance between the high-voltage system and the car body. Higher is safer; a low value means current is leaking to the body.
+
+Good: over 1,000 kΩ
+Check: 200–1,000 kΩ
+Low: under about 200 kΩ (500 Ω per volt at 400 V) — see a dealer
+
+8191 is most likely the highest value the sensor can report, which means very good insulation.
+
+General EV guidance, not MG specifications."</string>
+    <string name="ezs_ex_soc" formatted="false">"Charge left in the high-voltage battery, as a percentage of its current capacity.
+
+Typical daily use: 20–80%
+Caution: below 20% — charge soon
+Low: below 10% — the car may limit power
+
+General EV guidance, not MG specifications."</string>
+    <string name="ezs_ex_soh" formatted="false">"Battery capacity now compared with when it was new. Closer to 100% is better.
+
+Good: 80% and above
+Worn: 70–80%
+Low: below 70%
+
+Many battery warranties use about 70% — check your warranty book.
+
+General EV guidance, not MG specifications."</string>
+    <string name="ezs_ex_speed">Vehicle speed as calculated by the VCU.</string>
+    <string name="ezs_ex_tire_p">"Pressure from the sensor in each wheel.
+
+Compare with the label on the driver's door frame.
+More than about 10% below the label: inflate.
+A big difference between left and right: check for a leak.
+Most accurate when the tyres are cold."</string>
+    <string name="ezs_ex_tire_t">Air temperature inside the tyre. It rises after driving, which also raises the pressure reading.</string>
+    <string name="ezs_ex_voltage">Total voltage of the high-voltage pack. It rises and falls with charge and load, so on its own it says little about battery health — look at Cell Diff for that.</string>
+    <string name="ezs_ex_voltage_v">Total voltage of the high-voltage pack. It rises and falls with charge and load, so on its own it says little about battery health — look at Cell Diff for that.</string>
+    <string name="ezs_ext_air_comp_kpa">A/C pressure</string>
+    <string name="ezs_ext_air_comp_kw">A/C compressor power</string>
+    <string name="ezs_ext_bat_coolant_temp_c">Battery coolant</string>
+    <string name="ezs_ext_bat_soc">SoC from the BMS</string>
+    <string name="ezs_ext_batt_temp">Battery temperature</string>
+    <string name="ezs_ext_battery_a">Battery current</string>
+    <string name="ezs_ext_battery_kw">Battery power</string>
+    <string name="ezs_ext_battery_temp_c">Battery temperature</string>
+    <string name="ezs_ext_battery_v">Battery voltage</string>
+    <string name="ezs_ext_bms_voltage_v">Battery voltage (DC-DC)</string>
+    <string name="ezs_ext_c_battery_temp_c">Battery coolant</string>
+    <string name="ezs_ext_cell_diff">Cell difference</string>
+    <string name="ezs_ext_cell_max">Highest cell voltage</string>
+    <string name="ezs_ext_cell_max_volt_v">Highest cell voltage</string>
+    <string name="ezs_ext_cell_min">Lowest cell voltage</string>
+    <string name="ezs_ext_cell_min_volt_v">Lowest cell voltage</string>
+    <string name="ezs_ext_cmu_c">Module temperatures</string>
+    <string name="ezs_ext_cmu_v">Module cell voltages</string>
+    <string name="ezs_ext_comp_pressure">A/C pressure</string>
+    <string name="ezs_ext_coolant">Motor coolant</string>
+    <string name="ezs_ext_coolant_temp_c">Motor coolant</string>
+    <string name="ezs_ext_current">Battery current</string>
+    <string name="ezs_ext_current_a">Battery current</string>
+    <string name="ezs_ext_dc_temp_c">DC-DC temperature</string>
+    <string name="ezs_ext_drive_temp">Inverter temperature</string>
+    <string name="ezs_ext_drive_temp_c">Inverter temperature</string>
+    <string name="ezs_ext_drl">DRL status</string>
+    <string name="ezs_ext_eff">Efficiency</string>
+    <string name="ezs_ext_evap">Evaporator temperature</string>
+    <string name="ezs_ext_hv_coolant">Battery coolant</string>
+    <string name="ezs_ext_hv_current_a">HV input current</string>
+    <string name="ezs_ext_hv_voltage_v">HV input voltage</string>
+    <string name="ezs_ext_insulation">Insulation resistance</string>
+    <string name="ezs_ext_load">DC-DC load</string>
+    <string name="ezs_ext_lv_current_a">12 V current</string>
+    <string name="ezs_ext_lv_output_w">DC-DC output</string>
+    <string name="ezs_ext_lv_setpoint_v">12 V set point</string>
+    <string name="ezs_ext_lv_voltage_v">12 V system voltage</string>
+    <string name="ezs_ext_max_min_volt_v">Cell difference</string>
+    <string name="ezs_ext_mod_bcm">BCM — Body control</string>
+    <string name="ezs_ext_mod_bms">BMS — Battery management</string>
+    <string name="ezs_ext_mod_dcdc">DCDC — 12 V converter</string>
+    <string name="ezs_ext_mod_epb">EPB — Parking brake</string>
+    <string name="ezs_ext_mod_eps">EPS — Power steering</string>
+    <string name="ezs_ext_mod_escl">ESCL — Steering lock</string>
+    <string name="ezs_ext_mod_evcc">EVCC — Charging</string>
+    <string name="ezs_ext_mod_fdr">FDR — Front radar</string>
+    <string name="ezs_ext_mod_ficm">FICM — Infotainment</string>
+    <string name="ezs_ext_mod_fvcm">FVCM — Front camera</string>
+    <string name="ezs_ext_mod_gw">GW — Gateway</string>
+    <string name="ezs_ext_mod_hvac">HVAC — Air conditioning</string>
+    <string name="ezs_ext_mod_ipk">IPK — Instrument cluster</string>
+    <string name="ezs_ext_mod_peps">PEPS — Keyless</string>
+    <string name="ezs_ext_mod_rda">RDA — Blind spot</string>
+    <string name="ezs_ext_mod_scs_abs">SCS/ABS — Brakes</string>
+    <string name="ezs_ext_mod_scu">SCU — Gear selector</string>
+    <string name="ezs_ext_mod_sdm">SDM — Airbags</string>
+    <string name="ezs_ext_mod_tbox">TBOX — Telematics</string>
+    <string name="ezs_ext_mod_tc">TC — Motor inverter</string>
+    <string name="ezs_ext_mod_tpms">TPMS — Tyre pressure</string>
+    <string name="ezs_ext_mod_vcu">VCU — Vehicle control</string>
+    <string name="ezs_ext_motor_power_kw">Motor power</string>
+    <string name="ezs_ext_motor_speed_rpm">Motor speed</string>
+    <string name="ezs_ext_motor_temp">Motor temperature</string>
+    <string name="ezs_ext_motor_temp_c">Motor temperature</string>
+    <string name="ezs_ext_motor_torque_nm">Motor torque</string>
+    <string name="ezs_ext_none">No description yet</string>
+    <string name="ezs_ext_outdoor">Outside temperature</string>
+    <string name="ezs_ext_outside_temp_c">Outside temperature</string>
+    <string name="ezs_ext_plug">Charge plug status</string>
+    <string name="ezs_ext_power">Battery power</string>
+    <string name="ezs_ext_resistance_ohm">Insulation resistance</string>
+    <string name="ezs_ext_soc">Battery charge (SoC)</string>
+    <string name="ezs_ext_soh">Battery health (SoH)</string>
+    <string name="ezs_ext_speed">Speed</string>
+    <string name="ezs_ext_tire_p">Tyre pressure</string>
+    <string name="ezs_ext_tire_t">Tyre temperature</string>
+    <string name="ezs_ext_voltage">Battery voltage</string>
+    <string name="ezs_ext_voltage_v">Battery voltage</string>
+    <string name="ezs_fw_sub">VIN and ECU software versions</string>
+    <string name="ezs_history">History</string>
+    <string name="ezs_history_empty">No history yet. The current list is saved here each time you clear codes.</string>
+    <string name="ezs_history_title">Error code history</string>
+    <string name="ezs_insulation">Insulation</string>
+    <string name="ezs_no_codes">no codes</string>
+    <string name="ezs_reconnect">Reconnect</string>
+    <string name="ezs_scan">Scan</string>
+    <string name="ezs_stream_sub">Mix · Batt · DCDC · TPMS</string>
+    <string name="ezs_tools">Tools</string>
+    <string name="menu_drl_log">DRL log</string>
+    <string name="menu_language">Language · ภาษา</string>
+    <string name="menu_theme">Dark / Light Mode</string>
+    <string name="ezs_home_hv_batt">High-Voltage Battery (HV)</string>
+    <string name="ezs_home_power_dash">Power —</string>
+    <string name="ezs_home_cell_thermal">Cell Balance &amp; Battery Temp</string>
+    <string name="ezs_home_cell_min">Cell Min</string>
+    <string name="ezs_home_cell_max">Cell Max</string>
+    <string name="ezs_home_batt_temp">Batt Temp</string>
+    <string name="ezs_home_tpms_title">4-Wheel Tyre Pressure</string>
+    <string name="ezs_home_tpms_unit">psi</string>
+    <string name="ezs_home_wheel_fl">Front Left</string>
+    <string name="ezs_home_wheel_rl">Rear Left</string>
+    <string name="ezs_home_wheel_fr">Front Right</string>
+    <string name="ezs_home_wheel_rr">Rear Right</string>
+    <string name="ezs_home_trip_title">This Trip</string>
+    <string name="ezs_trip_dist">Distance</string>
+    <string name="ezs_home_trip_wait">Waiting to drive</string>
+    <string name="ezs_home_trip_hint">Long-press to reset trip</string>
+    <string name="ezs_home_mydash_sub">Driving · Temps · A/C &amp; Insul · Custom</string>
+    <string name="ezs_diag_hint">Tap Scan to check all ECUs · Long-press a row for details</string>
+    <string name="ezs_stream_live">● LIVE</string>
+    <string name="ezs_tab_general">General</string>
+    <string name="ezs_tab_battery">Battery</string>
+    <string name="ezs_tab_dcdc">DCDC</string>
+    <string name="ezs_tab_tpms">TPMS</string>
+    <string name="ezs_fw_banner">ECU hardware &amp; firmware versions</string>
+    <string name="ezs_soh_latest">Latest Battery Health (SOH)</string>
+    <string name="ezs_soh_hint">Long-press an entry to delete</string>
+    <string name="ezs_drl_guard_title">Background setup needed to keep DRL off</string>
+    <string name="ezs_drl_fix_batt">Disable Battery Saver →</string>
+    <string name="ezs_drl_fix_lock">Lock App (Recents) →</string>
+    <string name="menu_about">About</string>
+    <string name="car_app_library_version">1.4.0</string>
+</resources>

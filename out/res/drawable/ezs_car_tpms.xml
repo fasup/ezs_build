@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="100dp"
+    android:height="150dp"
+    android:viewportWidth="120"
+    android:viewportHeight="180">
+
+    <!-- Soft ground shadow -->
+    <path
+        android:fillColor="#160F2328"
+        android:pathData="M24,26 C24,14 96,14 96,26 L98,154 C98,168 22,168 22,154 Z" />
+
+    <!-- 4 Cute chunky rounded tires -->
+    <!-- Front Left Tire -->
+    <path
+        android:fillColor="#263B42"
+        android:pathData="M14,38 C14,34 17,31 21,31 L27,31 C29,31 30,33 30,35 L30,61 C30,63 29,65 27,65 L21,65 C17,65 14,62 14,58 Z" />
+    <!-- Front Right Tire -->
+    <path
+        android:fillColor="#263B42"
+        android:pathData="M90,35 C90,33 91,31 93,31 L99,31 C103,31 106,34 106,38 L106,58 C106,62 103,65 99,65 L93,65 C91,65 90,63 90,61 Z" />
+    <!-- Rear Left Tire -->
+    <path
+        android:fillColor="#263B42"
+        android:pathData="M14,121 C14,117 17,114 21,114 L27,114 C29,114 30,116 30,118 L30,144 C30,146 29,148 27,148 L21,148 C17,148 14,145 14,141 Z" />
+    <!-- Rear Right Tire -->
+    <path
+        android:fillColor="#263B42"
+        android:pathData="M90,118 C90,116 91,114 93,114 L99,114 C103,114 106,117 106,121 L106,141 C106,145 103,148 99,148 L93,148 C91,148 90,146 90,144 Z" />
+
+    <!-- Cute little side mirrors (ears) -->
+    <path
+        android:fillColor="#5CC9BE"
+        android:strokeColor="#349E94"
+        android:strokeWidth="1.5"
+        android:pathData="M15,63 C12,61 12,56 17,55 L26,56 L26,65 L19,65 Z" />
+    <path
+        android:fillColor="#5CC9BE"
+        android:strokeColor="#349E94"
+        android:strokeWidth="1.5"
+        android:pathData="M105,63 C108,61 108,56 103,55 L94,56 L94,65 L101,65 Z" />
+
+    <!-- Plump cute EV car body -->
+    <path
+        android:fillColor="#7CDCD2"
+        android:strokeColor="#3AA89E"
+        android:strokeWidth="2.4"
+        android:pathData="M24,42 C24,20 36,12 60,12 C84,12 96,20 96,42 L97,138 C97,158 86,166 60,166 C34,166 23,158 23,138 Z" />
+
+    <!-- Soft inner body highlight -->
+    <path
+        android:fillColor="#9BE8E0"
+        android:pathData="M30,44 C30,26 40,18 60,18 C80,18 90,26 90,44 L90,52 C80,46 40,46 30,52 Z" />
+
+    <!-- Cute curved front windshield -->
+    <path
+        android:fillColor="#1E3E47"
+        android:pathData="M32,52 C34,40 45,35 60,35 C75,35 86,40 88,52 L85,73 C77,69 43,69 35,73 Z" />
+    <!-- Windshield cute gloss streak -->
+    <path
+        android:fillColor="#50FFFFFF"
+        android:pathData="M38,53 C41,45 48,41 58,40 L52,55 C46,56 41,58 38,60 Z" />
+
+    <!-- Cute rounded cream/white EV roof -->
+    <path
+        android:fillColor="#F4FCFB"
+        android:strokeColor="#CBEBE8"
+        android:strokeWidth="1.5"
+        android:pathData="M35,74 C44,70 76,70 85,74 L84,126 C76,129 44,129 36,126 Z" />
+
+    <!-- Cute subtle EV leaf/bolt emblem on roof -->
+    <path
+        android:fillColor="#34B3A6"
+        android:pathData="M62,92 L54,103 L60,103 L58,112 L66,101 L60,101 Z" />
+
+    <!-- Cute curved rear window -->
+    <path
+        android:fillColor="#1E3E47"
+        android:pathData="M36,130 C44,133 76,133 84,130 L86,144 C82,151 73,154 60,154 C47,154 38,151 34,144 Z" />
+
+    <!-- Cute bright headlights (top left & right) -->
+    <path
+        android:fillColor="#FEF3C7"
+        android:strokeColor="#F59E0B"
+        android:strokeWidth="1.4"
+        android:pathData="M31,20 C35,16 42,16 44,21 C43,25 36,27 31,25 Z" />
+    <path
+        android:fillColor="#FEF3C7"
+        android:strokeColor="#F59E0B"
+        android:strokeWidth="1.4"
+        android:pathData="M89,20 C85,16 78,16 76,21 C77,25 84,27 89,25 Z" />
+
+    <!-- Cute coral taillights (bottom left & right) -->
+    <path
+        android:fillColor="#FB7185"
+        android:pathData="M32,157 C36,161 44,162 47,160 L45,155 C41,156 35,155 32,153 Z" />
+    <path
+        android:fillColor="#FB7185"
+        android:pathData="M88,157 C84,161 76,162 73,160 L75,155 C79,156 85,155 88,153 Z" />
+
+</vector>

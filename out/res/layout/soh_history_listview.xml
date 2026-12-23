@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/userListItem" android:background="@drawable/ezs_bg_card" android:paddingLeft="14.0dp" android:paddingTop="13.0dp" android:paddingRight="14.0dp" android:paddingBottom="13.0dp" android:longClickable="true" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="@color/ezs_accent" android:gravity="center" android:id="@id/soh_soh" android:background="@drawable/ezs_bg_pill_mint" android:paddingLeft="11.0dp" android:paddingTop="6.0dp" android:paddingRight="11.0dp" android:paddingBottom="6.0dp" android:layout_width="wrap_content" android:minWidth="86.0dp" android:layout_height="wrap_content" android:text="@string/lb_100" android:fontFamily="sans-serif-medium" />
+    <TextView android:textSize="15.5sp" android:textStyle="bold" android:textColor="@color/ezs_text" android:id="@id/soh_odo" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="12.0dp" android:text="@string/txt_odo" android:fontFamily="sans-serif-medium" />
+    <TextView android:textSize="13.0sp" android:textColor="@color/ezs_muted" android:id="@id/soh_date" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/txt_date" />
+</LinearLayout>

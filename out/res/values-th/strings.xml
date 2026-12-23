@@ -1,0 +1,545 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="Dash03Cell01">แบตเตอรี่</string>
+    <string name="Dash03Cell02">กำลังไฟ</string>
+    <string name="Dash03Cell03">แอร์</string>
+    <string name="Dash03Cell04">แรงดัน</string>
+    <string name="Dash03Cell05">กระแส</string>
+    <string name="Dash03Cell06">เซลล์ต่ำสุด</string>
+    <string name="Dash03Cell07">อุณหภูมิแบต</string>
+    <string name="Dash03Cell08">น้ำหล่อเย็น HV</string>
+    <string name="Dash03Cell09">น้ำหล่อเย็น</string>
+    <string name="Dash03Cell10">มอเตอร์</string>
+    <string name="Dash03Cell11">ชุดขับ</string>
+    <string name="Dash03Cell12">ภายนอก</string>
+    <string name="abc_action_bar_home_description">นำทางไปหน้าแรก</string>
+    <string name="abc_action_bar_up_description">กลับ</string>
+    <string name="abc_action_menu_overflow_description">ตัวเลือกอื่น</string>
+    <string name="abc_action_mode_done">เสร็จ</string>
+    <string name="abc_activity_chooser_view_see_all">ดูทั้งหมด</string>
+    <string name="abc_activitychooserview_choose_application">เลือกแอป</string>
+    <string name="abc_capital_off">ปิด</string>
+    <string name="abc_capital_on">เปิด</string>
+    <string name="abc_menu_alt_shortcut_label">Alt+</string>
+    <string name="abc_menu_ctrl_shortcut_label">Ctrl+</string>
+    <string name="abc_menu_delete_shortcut_label">ลบ</string>
+    <string name="abc_menu_enter_shortcut_label">Enter</string>
+    <string name="abc_menu_function_shortcut_label">Function+</string>
+    <string name="abc_menu_meta_shortcut_label">Meta+</string>
+    <string name="abc_menu_shift_shortcut_label">Shift+</string>
+    <string name="abc_menu_space_shortcut_label">Space</string>
+    <string name="abc_menu_sym_shortcut_label">Sym+</string>
+    <string name="abc_prepend_shortcut_label">เมนู+</string>
+    <string name="abc_search_hint">ค้นหา…</string>
+    <string name="abc_searchview_description_clear">ล้างคำค้นหา</string>
+    <string name="abc_searchview_description_query">คำค้นหา</string>
+    <string name="abc_searchview_description_search">ค้นหา</string>
+    <string name="abc_searchview_description_submit">ส่งคำค้นหา</string>
+    <string name="abc_searchview_description_voice">ค้นหาด้วยเสียง</string>
+    <string name="abc_shareactionprovider_share_with">แชร์กับ</string>
+    <string name="abc_shareactionprovider_share_with_application">แชร์ทาง %s</string>
+    <string name="abc_toolbar_collapse_description">ยุบ</string>
+    <string name="battery">แบตเตอรี่ (%)</string>
+    <string name="bottomsheet_action_expand_halfway">ขยายรายการครึ่งหนึ่ง</string>
+    <string name="btn_Export">ส่งออก</string>
+    <string name="btn_Refresh">รีเฟรช</string>
+    <string name="btn_Torque">แอป Torque</string>
+    <string name="btn_app">แอป</string>
+    <string name="btn_configuration">ตั้งค่า TPMS</string>
+    <string name="btn_dashborad">แดชบอร์ด</string>
+    <string name="btn_diagnostic">วิเคราะห์ปัญหา</string>
+    <string name="btn_drl_off">ปิด</string>
+    <string name="btn_drl_on">เปิด</string>
+    <string name="btn_open">เปิด</string>
+    <string name="btn_soh">ประวัติ SoH</string>
+    <string name="character_counter_content_description">ป้อนอักขระแล้ว %1$d จาก %2$d ตัว</string>
+    <string name="character_counter_overflowed_content_description">เกินจำนวนอักขระสูงสุด %1$d จาก %2$d</string>
+    <string name="clear_text_end_icon_content_description">ล้างข้อความ</string>
+    <string name="connected_status">ไม่มีอุปกรณ์</string>
+    <string name="error_icon_content_description">ข้อผิดพลาด</string>
+    <string name="exposed_dropdown_menu_content_description">แสดงเมนูแบบเลื่อนลง</string>
+    <string name="firmware_label">เวอร์ชันซอฟต์แวร์</string>
+    <string name="icon_content_description">ไอคอนกล่องโต้ตอบ</string>
+    <string name="item_view_role_description">แท็บ</string>
+    <string name="lb_Configuration">ตั้งค่า TPMS</string>
+    <string name="lb_DRL">ไฟเดย์ไลท์ (DRL)</string>
+    <string name="lb_Diagnostic">รหัสข้อผิดพลาด</string>
+    <string name="lb_Streaming">ข้อมูลสด (Streaming)</string>
+    <string name="lb_batttemp_name">แบตเตอรี่</string>
+    <string name="lb_eff_name">อัตราสิ้นเปลือง</string>
+    <string name="lb_function_header">ฟังก์ชันพิเศษ</string>
+    <string name="lb_motor_name">มอเตอร์</string>
+    <string name="lb_outside_name">ภายนอก</string>
+    <string name="lb_soctrip_name">ใช้ไป</string>
+    <string name="material_clock_toggle_content_description">เลือก AM หรือ PM</string>
+    <string name="material_hour_selection">เลือกชั่วโมง</string>
+    <string name="material_hour_suffix">%1$s นาฬิกา</string>
+    <string name="material_minute_selection">เลือกนาที</string>
+    <string name="material_minute_suffix">%1$s นาที</string>
+    <string name="material_timepicker_am">AM</string>
+    <string name="material_timepicker_clock_mode_description">สลับไปโหมดนาฬิกาเพื่อป้อนเวลา</string>
+    <string name="material_timepicker_hour">ชั่วโมง</string>
+    <string name="material_timepicker_minute">นาที</string>
+    <string name="material_timepicker_pm">PM</string>
+    <string name="material_timepicker_select_time">เลือกเวลา</string>
+    <string name="material_timepicker_text_input_mode_description">สลับไปโหมดป้อนข้อความเพื่อป้อนเวลา</string>
+    <string name="menu_devices">อุปกรณ์</string>
+    <string name="menu_disconnect">ตัดการเชื่อมต่อ</string>
+    <string name="menu_quit">ออก</string>
+    <string name="mtrl_badge_numberless_content_description">การแจ้งเตือนใหม่</string>
+    <string name="mtrl_chip_close_icon_content_description">นำ %1$s ออก</string>
+    <string name="mtrl_exceed_max_badge_number_content_description">การแจ้งเตือนใหม่มากกว่า %1$d รายการ</string>
+    <string name="mtrl_picker_a11y_next_month">เปลี่ยนไปที่เดือนถัดไป</string>
+    <string name="mtrl_picker_a11y_prev_month">เปลี่ยนไปที่เดือนก่อนหน้า</string>
+    <string name="mtrl_picker_announce_current_selection">การเลือกในปัจจุบัน: %1$s</string>
+    <string name="mtrl_picker_confirm">@android:string/ok</string>
+    <string name="mtrl_picker_date_header_selected">%1$s</string>
+    <string name="mtrl_picker_date_header_title">เลือกวันที่</string>
+    <string name="mtrl_picker_date_header_unselected">วันที่ที่เลือก</string>
+    <string name="mtrl_picker_day_of_week_column_header">คอลัมน์ของวัน: %1$s</string>
+    <string name="mtrl_picker_invalid_format">รูปแบบไม่ถูกต้อง</string>
+    <string name="mtrl_picker_invalid_format_example">ตัวอย่าง: %1$s</string>
+    <string name="mtrl_picker_invalid_format_use">ใช้: %1$s</string>
+    <string name="mtrl_picker_invalid_range">ช่วงไม่ถูกต้อง</string>
+    <string name="mtrl_picker_navigate_to_year_description">ไปที่ปี %1$s</string>
+    <string name="mtrl_picker_out_of_range">วันที่ไม่อยู่ในช่วงที่อนุญาต: %1$s</string>
+    <string name="mtrl_picker_range_header_only_end_selected">วันที่เริ่มต้น – %1$s</string>
+    <string name="mtrl_picker_range_header_only_start_selected">%1$s – วันที่สิ้นสุด</string>
+    <string name="mtrl_picker_range_header_selected">%1$s – %2$s</string>
+    <string name="mtrl_picker_range_header_title">เลือกช่วง</string>
+    <string name="mtrl_picker_range_header_unselected">วันที่เริ่มต้น – วันที่สิ้นสุด</string>
+    <string name="mtrl_picker_save">บันทึก</string>
+    <string name="mtrl_picker_text_input_date_hint">วันที่</string>
+    <string name="mtrl_picker_text_input_date_range_end_hint">วันที่สิ้นสุด</string>
+    <string name="mtrl_picker_text_input_date_range_start_hint">วันที่เริ่มต้น</string>
+    <string name="mtrl_picker_text_input_day_abbr">ว</string>
+    <string name="mtrl_picker_text_input_month_abbr">ด</string>
+    <string name="mtrl_picker_text_input_year_abbr">ป</string>
+    <string name="mtrl_picker_toggle_to_calendar_input_mode">สลับไปใช้โหมดป้อนข้อมูลปฏิทิน</string>
+    <string name="mtrl_picker_toggle_to_day_selection">แตะเพื่อสลับไปใช้การเลือกวัน</string>
+    <string name="mtrl_picker_toggle_to_text_input_mode">สลับไปใช้โหมดป้อนข้อมูลข้อความ</string>
+    <string name="mtrl_picker_toggle_to_year_selection">แตะเพื่อสลับไปใช้การเลือกปี</string>
+    <string name="nav_app_bar_navigate_up_description">นำทางขึ้น</string>
+    <string name="nav_app_bar_open_drawer_description">เปิดลิ้นชักการนำทาง</string>
+    <string name="password_toggle_content_description">แสดงรหัสผ่าน</string>
+    <string name="search_menu_title">ค้นหา</string>
+    <string name="sohHistory_label">ประวัติสุขภาพแบต</string>
+    <string name="status_bar_notification_info_overflow">999+</string>
+    <string name="temperature">อุณหภูมิ (°C)</string>
+    <string name="ws_action_drawer_content_description">ลิ้นชักการดำเนินการ</string>
+    <string name="ws_navigation_drawer_content_description">ลิ้นชักการนำทาง</string>
+    <string name="ezs_before_clear">ก่อนลบ</string>
+    <string name="ezs_bt_paired">จับคู่แล้ว</string>
+    <string name="ezs_bt_title">อุปกรณ์ Bluetooth</string>
+    <string name="ezs_cancel">ยกเลิก</string>
+    <string name="ezs_cell_diff">เซลล์ต่างกัน</string>
+    <string name="ezs_cell_max">เซลล์สูงสุด</string>
+    <string name="ezs_clear">ลบรหัส</string>
+    <string name="ezs_clear_msg">ส่งคำสั่งลบรหัส (14 FF FF FF) ไปทั้ง 22 กล่อง ประวัติข้อผิดพลาดและข้อมูล freeze frame ที่บันทึกในรถจะหายไป ถ้าปัญหายังอยู่ รหัสจะกลับมาอีก ควรทำตอนเปิดรถและจอดอยู่กับที่ แอปจะบันทึกรายการปัจจุบันไว้ในประวัติก่อน ลบเสร็จแล้วกดสแกนเพื่ออ่านรหัสใหม่</string>
+    <string name="ezs_clear_title">ลบรหัสข้อผิดพลาดทั้งหมด?</string>
+    <string name="ezs_clear_yes">ลบ</string>
+    <string name="ezs_close">ปิด</string>
+    <string name="ezs_comp">แรงดันคอม</string>
+    <string name="ezs_conn_bt">กำลังต่อ Bluetooth กับตัว OBD</string>
+    <string name="ezs_conn_bt_off">Bluetooth ปิดอยู่</string>
+    <string name="ezs_conn_car">กำลังเชื่อมกับรถ</string>
+    <string name="ezs_conn_elm">กำลังตั้งค่าตัว OBD</string>
+    <string name="ezs_conn_retry_now">กำลังเชื่อมต่อใหม่</string>
+    <string name="ezs_conn_try">ครั้งที่</string>
+    <string name="ezs_conn_wait_lost">การเชื่อมต่อหลุด - ลองใหม่ใน %d วิ</string>
+    <string name="ezs_conn_wait_none">ไม่พบตัว OBD (ดับรถ/อยู่ไกล) - ลองใหม่ใน %d วิ</string>
+    <string name="ezs_diag_sub">อ่านและลบรหัสข้อผิดพลาด</string>
+    <string name="ezs_drl_note">ไฟจะกลับมาติดเองเมื่อออกจากแอปหรือการเชื่อมต่อหลุด</string>
+    <string name="ezs_drl_off">● ไฟ DRL ดับ</string>
+    <string name="ezs_drl_on">● ไฟ DRL ติด</string>
+    <string name="ezs_drl_sub">สั่งผ่านกล่อง BCM</string>
+    <string name="ezs_drl_unknown">● ไฟ DRL —</string>
+    <string name="ezs_evap">Evap แอร์</string>
+    <string name="ezs_ex_air_comp_kpa">แรงดันในระบบน้ำยาแอร์ ขึ้นกับว่าแอร์ทำงานอยู่ไหมและอากาศภายนอก ใช้เทียบเมื่อสงสัยว่าน้ำยาแอร์รั่ว</string>
+    <string name="ezs_ex_air_comp_kw">กำลังไฟที่คอมเพรสเซอร์แอร์ใช้ 0 แปลว่าคอมไม่ได้ทำงาน จะสูงขึ้นเมื่อแอร์ทำงานหนักในวันที่ร้อน</string>
+    <string name="ezs_ex_bat_coolant_temp_c">"อุณหภูมิน้ำหล่อเย็นในวงจรของแบตแรงสูง ปกติใกล้เคียงอุณหภูมิแบต
+
+ดี: 15–35 °C
+ร้อน: 35–45 °C
+ร้อนเกิน: เกิน 45 °C
+
+เกณฑ์ทั่วไปสำหรับรถไฟฟ้า ไม่ใช่ค่าจากผู้ผลิต MG"</string>
+    <string name="ezs_ex_bat_soc" formatted="false">"เปอร์เซ็นต์แบตที่ BMS คำนวณจริง มักต่างจากหน้าปัดเล็กน้อย เพราะหน้าปัดเผื่อช่วงบนและล่างไว้
+
+ใช้งานทั่วไป: 20–80%
+ต่ำ: ต่ำกว่า 10%
+
+เกณฑ์ทั่วไปสำหรับรถไฟฟ้า ไม่ใช่ค่าจากผู้ผลิต MG"</string>
+    <string name="ezs_ex_batt_temp">"อุณหภูมิของแบตแรงสูง มีผลต่อกำลังรถและความเร็วการชาร์จ
+
+ดี: 15–35 °C
+ร้อน: 35–45 °C (ชาร์จเร็ว DC อาจช้าลง)
+ร้อนเกิน: เกิน 45 °C ควรพักรถ
+เย็นจัด: ต่ำกว่า 0 °C กำลังและการชาร์จลดลง
+
+เกณฑ์ทั่วไปสำหรับรถไฟฟ้า ไม่ใช่ค่าจากผู้ผลิต MG"</string>
+    <string name="ezs_ex_battery_a">กระแสไฟเข้าหรือออกจากแบต เครื่องหมายเหมือนกำลังไฟ ค่าลบแปลว่ารถกำลังดึงไฟจากแบต</string>
+    <string name="ezs_ex_battery_kw">"กำลังไฟที่ไหลเข้าหรือออกจากแบตแรงสูง (แรงดัน × กระแส) ถ้าจอดเปิดรถแล้วค่าติดลบ แปลว่ารถกำลังใช้ไฟ
+
+ไม่มีช่วงปกติตายตัว ขึ้นกับการขับ แอร์ และการชาร์จ"</string>
+    <string name="ezs_ex_battery_temp_c">"อุณหภูมิของแบตแรงสูง มีผลต่อกำลังรถและความเร็วการชาร์จ
+
+ดี: 15–35 °C
+ร้อน: 35–45 °C (ชาร์จเร็ว DC อาจช้าลง)
+ร้อนเกิน: เกิน 45 °C ควรพักรถ
+เย็นจัด: ต่ำกว่า 0 °C กำลังและการชาร์จลดลง
+
+เกณฑ์ทั่วไปสำหรับรถไฟฟ้า ไม่ใช่ค่าจากผู้ผลิต MG"</string>
+    <string name="ezs_ex_battery_v">แรงดันรวมของแบตแรงสูงทั้งแพ็ก ขึ้นลงตามระดับแบตและโหลด ดูค่านี้อย่างเดียวบอกสุขภาพแบตไม่ได้ ให้ดูค่า \"เซลล์ต่างกัน\" แทน</string>
+    <string name="ezs_ex_bms_voltage_v">แรงดันแบตแรงสูงที่ DCDC วัดได้ ควรใกล้เคียงค่าของ BMS ถ้าต่างกันมากอาจมีเซนเซอร์ผิดปกติ</string>
+    <string name="ezs_ex_c_battery_temp_c">"อุณหภูมิน้ำหล่อเย็นในวงจรของแบตแรงสูง ปกติใกล้เคียงอุณหภูมิแบต
+
+ดี: 15–35 °C
+ร้อน: 35–45 °C
+ร้อนเกิน: เกิน 45 °C
+
+เกณฑ์ทั่วไปสำหรับรถไฟฟ้า ไม่ใช่ค่าจากผู้ผลิต MG"</string>
+    <string name="ezs_ex_cell_diff">"แรงดันเซลล์สูงสุดลบเซลล์ต่ำสุด บอกว่าเซลล์ในแพ็กสมดุลกันแค่ไหน ยิ่งน้อยยิ่งดี
+
+ดี: ต่ำกว่า 20 mV
+ควรติดตาม: 20–50 mV
+สูง: เกิน 50 mV ควรให้ศูนย์ตรวจ
+
+แบต LFP ช่วงแบตกลาง ๆ ค่านี้จะต่ำ ตอนเกือบเต็มหรือเกือบหมดจะสูงขึ้นได้เป็นปกติ ให้เทียบค่าที่ระดับแบตใกล้เคียงกัน
+
+เกณฑ์ทั่วไปสำหรับรถไฟฟ้า ไม่ใช่ค่าจากผู้ผลิต MG"</string>
+    <string name="ezs_ex_cell_max">"แรงดันของเซลล์ที่สูงที่สุดในแพ็ก แรงดันเซลล์ราว 3.3 V ที่แบต 77% บอกว่าน่าจะเป็นแบตชนิด LFP ช่วงค่านี้จึงอิงแบต LFP
+
+ปกติ: 3.0–3.6 V
+สูง: เกิน 3.6 V (ช่วงชาร์จเต็ม)
+สูงเกิน: เกิน 3.65 V
+
+เกณฑ์ทั่วไปสำหรับรถไฟฟ้า ไม่ใช่ค่าจากผู้ผลิต MG"</string>
+    <string name="ezs_ex_cell_max_volt_v">"แรงดันของเซลล์ที่สูงที่สุดในแพ็ก แรงดันเซลล์ราว 3.3 V ที่แบต 77% บอกว่าน่าจะเป็นแบตชนิด LFP ช่วงค่านี้จึงอิงแบต LFP
+
+ปกติ: 3.0–3.6 V
+สูง: เกิน 3.6 V (ช่วงชาร์จเต็ม)
+สูงเกิน: เกิน 3.65 V
+
+เกณฑ์ทั่วไปสำหรับรถไฟฟ้า ไม่ใช่ค่าจากผู้ผลิต MG"</string>
+    <string name="ezs_ex_cell_min">"แรงดันของเซลล์ที่ต่ำที่สุดในแพ็ก เซลล์นี้เป็นตัวกำหนดว่ารถวิ่งได้ถึงเมื่อไร ช่วงค่าอิงแบต LFP
+
+ปกติ: 3.0–3.6 V
+ต่ำ: ต่ำกว่า 3.0 V (ใกล้หมด)
+ต่ำมาก: ต่ำกว่า 2.8 V
+
+เกณฑ์ทั่วไปสำหรับรถไฟฟ้า ไม่ใช่ค่าจากผู้ผลิต MG"</string>
+    <string name="ezs_ex_cell_min_volt_v">"แรงดันของเซลล์ที่ต่ำที่สุดในแพ็ก เซลล์นี้เป็นตัวกำหนดว่ารถวิ่งได้ถึงเมื่อไร ช่วงค่าอิงแบต LFP
+
+ปกติ: 3.0–3.6 V
+ต่ำ: ต่ำกว่า 3.0 V (ใกล้หมด)
+ต่ำมาก: ต่ำกว่า 2.8 V
+
+เกณฑ์ทั่วไปสำหรับรถไฟฟ้า ไม่ใช่ค่าจากผู้ผลิต MG"</string>
+    <string name="ezs_ex_cmu_c">"เซนเซอร์อุณหภูมิ 3 จุดในแต่ละโมดูลแบต ให้เทียบระหว่างโมดูล ถ้ามีโมดูลที่ร้อนกว่าตัวอื่นชัดเจนควรติดตาม
+
+ดี: 15–35 °C
+ร้อนเกิน: เกิน 45 °C
+
+เกณฑ์ทั่วไปสำหรับรถไฟฟ้า ไม่ใช่ค่าจากผู้ผลิต MG"</string>
+    <string name="ezs_ex_cmu_v">"แบตแบ่งเป็น 9 โมดูล (CMU) แต่ละแถวแสดงแรงดันเซลล์ 2 ค่าของโมดูลนั้น ให้เทียบระหว่างโมดูล ถ้ามีโมดูลที่ต่ำกว่าตัวอื่นชัดเจนควรติดตาม
+
+ปกติ (LFP): 3.0–3.6 V
+
+เกณฑ์ทั่วไปสำหรับรถไฟฟ้า ไม่ใช่ค่าจากผู้ผลิต MG"</string>
+    <string name="ezs_ex_comp_pressure">แรงดันในระบบน้ำยาแอร์ ขึ้นกับว่าแอร์ทำงานอยู่ไหมและอากาศภายนอก ใช้เทียบเมื่อสงสัยว่าน้ำยาแอร์รั่ว</string>
+    <string name="ezs_ex_coolant">อุณหภูมิน้ำหล่อเย็นวงจรมอเตอร์และชุดขับ แยกจากวงจรแบต ยังไม่มีเกณฑ์ที่เชื่อถือได้สำหรับรถรุ่นนี้ ถ้าขึ้น \"-\" แปลว่ารถไม่ส่งค่านี้มา MG EP อาจใช้คำสั่งอ่านต่างจาก ZS EV</string>
+    <string name="ezs_ex_coolant_temp_c">อุณหภูมิน้ำหล่อเย็นวงจรมอเตอร์และชุดขับ แยกจากวงจรแบต ยังไม่มีเกณฑ์ที่เชื่อถือได้สำหรับรถรุ่นนี้ ถ้าขึ้น \"-\" แปลว่ารถไม่ส่งค่านี้มา MG EP อาจใช้คำสั่งอ่านต่างจาก ZS EV</string>
+    <string name="ezs_ex_current">กระแสไฟเข้าหรือออกจากแบต เครื่องหมายเหมือนกำลังไฟ ค่าลบแปลว่ารถกำลังดึงไฟจากแบต</string>
+    <string name="ezs_ex_current_a">กระแสไฟเข้าหรือออกจากแบต เครื่องหมายเหมือนกำลังไฟ ค่าลบแปลว่ารถกำลังดึงไฟจากแบต</string>
+    <string name="ezs_ex_dc_temp_c">อุณหภูมิของตัวแปลงไฟ DCDC สูงขึ้นเมื่อใช้ไฟ 12V มาก</string>
+    <string name="ezs_ex_drive_temp">อุณหภูมิของอินเวอร์เตอร์ที่แปลงไฟแบตไปขับมอเตอร์ สูงขึ้นเมื่อใช้กำลังมาก ยังไม่มีเกณฑ์ที่เชื่อถือได้สำหรับรถรุ่นนี้ ถ้าขึ้น \"-\" แปลว่ารถไม่ส่งค่านี้มา</string>
+    <string name="ezs_ex_drive_temp_c">อุณหภูมิของอินเวอร์เตอร์ที่แปลงไฟแบตไปขับมอเตอร์ สูงขึ้นเมื่อใช้กำลังมาก ยังไม่มีเกณฑ์ที่เชื่อถือได้สำหรับรถรุ่นนี้ ถ้าขึ้น \"-\" แปลว่ารถไม่ส่งค่านี้มา</string>
+    <string name="ezs_ex_drl">ไฟวิ่งกลางวัน อ่านสดจากกล่องควบคุมตัวถัง (BCM) จุดเขียว = ไฟ DRL ติด จุดแดง = ไฟ DRL ดับ เป็นสิ่งที่ BCM สั่งไฟอยู่ตอนนี้ จึงเห็นได้ถ้าไฟกลับมาติดเอง จุดเทา = ไม่มีค่าใหม่ใน 15 วินาที (ไม่ได้เชื่อมต่อ หรือหน้าอื่นกำลังอ่านค่าอยู่) บอกไม่ได้ว่าหลอดเสียหรือไม่</string>
+    <string name="ezs_ex_eff">พลังงานที่ใช้ต่อกิโลเมตร (Wh/km) แอปคำนวณจากกำลังไฟแบตและความเร็ว เฉพาะตอนวิ่งเกิน 3 km/h ยิ่งต่ำยิ่งประหยัด ขึ้นกับความเร็ว แอร์ และสภาพถนน</string>
+    <string name="ezs_ex_evap">อุณหภูมิคอยล์เย็นของแอร์ ยิ่งต่ำยิ่งเย็น ถ้าเปิดแอร์แล้วค่านี้ไม่ลดลง แอร์อาจทำงานไม่เต็มที่</string>
+    <string name="ezs_ex_hv_coolant">"อุณหภูมิน้ำหล่อเย็นในวงจรของแบตแรงสูง ปกติใกล้เคียงอุณหภูมิแบต
+
+ดี: 15–35 °C
+ร้อน: 35–45 °C
+ร้อนเกิน: เกิน 45 °C
+
+เกณฑ์ทั่วไปสำหรับรถไฟฟ้า ไม่ใช่ค่าจากผู้ผลิต MG"</string>
+    <string name="ezs_ex_hv_current_a">กระแสด้านแรงสูงที่ DCDC ดึงจากแบต</string>
+    <string name="ezs_ex_hv_voltage_v">แรงดันด้านแรงสูงที่เข้า DCDC</string>
+    <string name="ezs_ex_insulation">"ความต้านทานระหว่างระบบไฟแรงสูงกับตัวถังรถ ยิ่งสูงยิ่งปลอดภัย ค่าต่ำแปลว่ามีไฟรั่วลงตัวถัง
+
+ดี: เกิน 1,000 kΩ
+ควรตรวจ: 200–1,000 kΩ
+ต่ำ: ต่ำกว่าราว 200 kΩ (500 Ω ต่อโวลต์ที่ 400 V) ควรเข้าศูนย์
+
+8191 น่าจะเป็นค่าสูงสุดที่เซนเซอร์วัดได้ แปลว่าฉนวนดีมาก
+
+เกณฑ์ทั่วไปสำหรับรถไฟฟ้า ไม่ใช่ค่าจากผู้ผลิต MG"</string>
+    <string name="ezs_ex_load">ภาระของ DCDC เทียบกับกำลังสูงสุดที่จ่ายได้</string>
+    <string name="ezs_ex_lv_current_a">กระแสที่ DCDC จ่ายให้ระบบไฟ 12V ทั้งไฟ พัดลม โบลเวอร์แอร์ และเครื่องเสียง</string>
+    <string name="ezs_ex_lv_output_w">กำลังไฟที่ DCDC แปลงจากแบตแรงสูงไปให้ระบบ 12V</string>
+    <string name="ezs_ex_lv_setpoint_v">แรงดัน 12V ที่ DCDC ตั้งเป้าจะจ่าย</string>
+    <string name="ezs_ex_lv_voltage_v">"แรงดันระบบไฟ 12V ขณะเปิดรถ ซึ่ง DCDC กำลังชาร์จแบต 12V ให้
+
+ปกติ (เปิดรถ): 13.0–14.8 V
+ต่ำ: ต่ำกว่า 13 V
+ต่ำมาก: ต่ำกว่า 12 V
+
+ถ้าดับรถแล้ววัดแบต 12V ได้ต่ำกว่าราว 12.2 V แบตเริ่มอ่อน
+
+เกณฑ์ทั่วไปสำหรับรถไฟฟ้า ไม่ใช่ค่าจากผู้ผลิต MG"</string>
+    <string name="ezs_ex_max_min_volt_v">"แรงดันเซลล์สูงสุดลบเซลล์ต่ำสุด หน่วยเป็นโวลต์ (0.020 V = 20 mV) ยิ่งน้อยยิ่งดี
+
+ดี: ต่ำกว่า 0.020 V
+ควรติดตาม: 0.020–0.050 V
+สูง: เกิน 0.050 V ควรให้ศูนย์ตรวจ
+
+เกณฑ์ทั่วไปสำหรับรถไฟฟ้า ไม่ใช่ค่าจากผู้ผลิต MG"</string>
+    <string name="ezs_ex_mod_bcm">"ควบคุมไฟ กลอนประตู ที่ปัดน้ำฝน ฯลฯ ปุ่มเปิด/ปิด DRL สั่งผ่านกล่องนี้
+
+ในรายการนี้: \"Not response\" แปลว่ากล่องไม่ตอบ (ดับรถอยู่ หรือรถไม่มีกล่องนี้) ตัวเลขในวงเล็บคือจำนวนรายการที่อ่านได้ สถานะ: [Current] เกิดอยู่ตอนนี้, [Pending] เจอแต่ยังไม่ยืนยัน, [Past] เคยเกิด, [Aging] กำลังจะหายไป ถ้าไม่มีรหัสคือปกติ"</string>
+    <string name="ezs_ex_mod_bms">"ดูแลแบตแรงสูง ทั้งแรงดันเซลล์ อุณหภูมิ SoC และ SoH
+
+ในรายการนี้: \"Not response\" แปลว่ากล่องไม่ตอบ (ดับรถอยู่ หรือรถไม่มีกล่องนี้) ตัวเลขในวงเล็บคือจำนวนรายการที่อ่านได้ สถานะ: [Current] เกิดอยู่ตอนนี้, [Pending] เจอแต่ยังไม่ยืนยัน, [Past] เคยเกิด, [Aging] กำลังจะหายไป ถ้าไม่มีรหัสคือปกติ"</string>
+    <string name="ezs_ex_mod_dcdc">"แปลงไฟจากแบตแรงสูงเป็น 12V และชาร์จแบต 12V
+
+ในรายการนี้: \"Not response\" แปลว่ากล่องไม่ตอบ (ดับรถอยู่ หรือรถไม่มีกล่องนี้) ตัวเลขในวงเล็บคือจำนวนรายการที่อ่านได้ สถานะ: [Current] เกิดอยู่ตอนนี้, [Pending] เจอแต่ยังไม่ยืนยัน, [Past] เคยเกิด, [Aging] กำลังจะหายไป ถ้าไม่มีรหัสคือปกติ"</string>
+    <string name="ezs_ex_mod_epb">"เบรกมือไฟฟ้า
+
+ในรายการนี้: \"Not response\" แปลว่ากล่องไม่ตอบ (ดับรถอยู่ หรือรถไม่มีกล่องนี้) ตัวเลขในวงเล็บคือจำนวนรายการที่อ่านได้ สถานะ: [Current] เกิดอยู่ตอนนี้, [Pending] เจอแต่ยังไม่ยืนยัน, [Past] เคยเกิด, [Aging] กำลังจะหายไป ถ้าไม่มีรหัสคือปกติ"</string>
+    <string name="ezs_ex_mod_eps">"ระบบช่วยผ่อนแรงพวงมาลัยไฟฟ้า
+
+ในรายการนี้: \"Not response\" แปลว่ากล่องไม่ตอบ (ดับรถอยู่ หรือรถไม่มีกล่องนี้) ตัวเลขในวงเล็บคือจำนวนรายการที่อ่านได้ สถานะ: [Current] เกิดอยู่ตอนนี้, [Pending] เจอแต่ยังไม่ยืนยัน, [Past] เคยเกิด, [Aging] กำลังจะหายไป ถ้าไม่มีรหัสคือปกติ"</string>
+    <string name="ezs_ex_mod_escl">"ระบบล็อกพวงมาลัยไฟฟ้า
+
+ในรายการนี้: \"Not response\" แปลว่ากล่องไม่ตอบ (ดับรถอยู่ หรือรถไม่มีกล่องนี้) ตัวเลขในวงเล็บคือจำนวนรายการที่อ่านได้ สถานะ: [Current] เกิดอยู่ตอนนี้, [Pending] เจอแต่ยังไม่ยืนยัน, [Past] เคยเกิด, [Aging] กำลังจะหายไป ถ้าไม่มีรหัสคือปกติ"</string>
+    <string name="ezs_ex_mod_evcc">"สื่อสารกับเครื่องชาร์จผ่านช่องชาร์จ
+
+ในรายการนี้: \"Not response\" แปลว่ากล่องไม่ตอบ (ดับรถอยู่ หรือรถไม่มีกล่องนี้) ตัวเลขในวงเล็บคือจำนวนรายการที่อ่านได้ สถานะ: [Current] เกิดอยู่ตอนนี้, [Pending] เจอแต่ยังไม่ยืนยัน, [Past] เคยเกิด, [Aging] กำลังจะหายไป ถ้าไม่มีรหัสคือปกติ"</string>
+    <string name="ezs_ex_mod_fdr">"เรดาร์หน้าสำหรับครูซคอนโทรลและเบรกฉุกเฉิน
+
+ในรายการนี้: \"Not response\" แปลว่ากล่องไม่ตอบ (ดับรถอยู่ หรือรถไม่มีกล่องนี้) ตัวเลขในวงเล็บคือจำนวนรายการที่อ่านได้ สถานะ: [Current] เกิดอยู่ตอนนี้, [Pending] เจอแต่ยังไม่ยืนยัน, [Past] เคยเกิด, [Aging] กำลังจะหายไป ถ้าไม่มีรหัสคือปกติ"</string>
+    <string name="ezs_ex_mod_ficm">"จอกลางและเครื่องเสียง
+
+ในรายการนี้: \"Not response\" แปลว่ากล่องไม่ตอบ (ดับรถอยู่ หรือรถไม่มีกล่องนี้) ตัวเลขในวงเล็บคือจำนวนรายการที่อ่านได้ สถานะ: [Current] เกิดอยู่ตอนนี้, [Pending] เจอแต่ยังไม่ยืนยัน, [Past] เคยเกิด, [Aging] กำลังจะหายไป ถ้าไม่มีรหัสคือปกติ"</string>
+    <string name="ezs_ex_mod_fvcm">"กล้องหน้าสำหรับระบบช่วยเลนและระบบช่วยขับ
+
+ในรายการนี้: \"Not response\" แปลว่ากล่องไม่ตอบ (ดับรถอยู่ หรือรถไม่มีกล่องนี้) ตัวเลขในวงเล็บคือจำนวนรายการที่อ่านได้ สถานะ: [Current] เกิดอยู่ตอนนี้, [Pending] เจอแต่ยังไม่ยืนยัน, [Past] เคยเกิด, [Aging] กำลังจะหายไป ถ้าไม่มีรหัสคือปกติ"</string>
+    <string name="ezs_ex_mod_gw">"เชื่อมเครือข่ายต่าง ๆ ในรถเข้าด้วยกัน แอปอ่านรุ่นรถจากกล่องนี้ด้วย
+
+ในรายการนี้: \"Not response\" แปลว่ากล่องไม่ตอบ (ดับรถอยู่ หรือรถไม่มีกล่องนี้) ตัวเลขในวงเล็บคือจำนวนรายการที่อ่านได้ สถานะ: [Current] เกิดอยู่ตอนนี้, [Pending] เจอแต่ยังไม่ยืนยัน, [Past] เคยเกิด, [Aging] กำลังจะหายไป ถ้าไม่มีรหัสคือปกติ"</string>
+    <string name="ezs_ex_mod_hvac">"ระบบปรับอากาศ
+
+ในรายการนี้: \"Not response\" แปลว่ากล่องไม่ตอบ (ดับรถอยู่ หรือรถไม่มีกล่องนี้) ตัวเลขในวงเล็บคือจำนวนรายการที่อ่านได้ สถานะ: [Current] เกิดอยู่ตอนนี้, [Pending] เจอแต่ยังไม่ยืนยัน, [Past] เคยเกิด, [Aging] กำลังจะหายไป ถ้าไม่มีรหัสคือปกติ"</string>
+    <string name="ezs_ex_mod_ipk">"หน้าปัดรถ เก็บเลขไมล์ไว้ด้วย
+
+ในรายการนี้: \"Not response\" แปลว่ากล่องไม่ตอบ (ดับรถอยู่ หรือรถไม่มีกล่องนี้) ตัวเลขในวงเล็บคือจำนวนรายการที่อ่านได้ สถานะ: [Current] เกิดอยู่ตอนนี้, [Pending] เจอแต่ยังไม่ยืนยัน, [Past] เคยเกิด, [Aging] กำลังจะหายไป ถ้าไม่มีรหัสคือปกติ"</string>
+    <string name="ezs_ex_mod_peps">"ระบบปลดล็อกและสตาร์ทแบบไม่ใช้กุญแจ
+
+ในรายการนี้: \"Not response\" แปลว่ากล่องไม่ตอบ (ดับรถอยู่ หรือรถไม่มีกล่องนี้) ตัวเลขในวงเล็บคือจำนวนรายการที่อ่านได้ สถานะ: [Current] เกิดอยู่ตอนนี้, [Pending] เจอแต่ยังไม่ยืนยัน, [Past] เคยเกิด, [Aging] กำลังจะหายไป ถ้าไม่มีรหัสคือปกติ"</string>
+    <string name="ezs_ex_mod_rda">"เรดาร์หลังสำหรับเตือนจุดอับสายตา
+
+ในรายการนี้: \"Not response\" แปลว่ากล่องไม่ตอบ (ดับรถอยู่ หรือรถไม่มีกล่องนี้) ตัวเลขในวงเล็บคือจำนวนรายการที่อ่านได้ สถานะ: [Current] เกิดอยู่ตอนนี้, [Pending] เจอแต่ยังไม่ยืนยัน, [Past] เคยเกิด, [Aging] กำลังจะหายไป ถ้าไม่มีรหัสคือปกติ"</string>
+    <string name="ezs_ex_mod_scs_abs">"ระบบเบรก ABS และระบบควบคุมการทรงตัว
+
+ในรายการนี้: \"Not response\" แปลว่ากล่องไม่ตอบ (ดับรถอยู่ หรือรถไม่มีกล่องนี้) ตัวเลขในวงเล็บคือจำนวนรายการที่อ่านได้ สถานะ: [Current] เกิดอยู่ตอนนี้, [Pending] เจอแต่ยังไม่ยืนยัน, [Past] เคยเกิด, [Aging] กำลังจะหายไป ถ้าไม่มีรหัสคือปกติ"</string>
+    <string name="ezs_ex_mod_scu">"ชุดเลือกเกียร์ (P, R, N, D)
+
+ในรายการนี้: \"Not response\" แปลว่ากล่องไม่ตอบ (ดับรถอยู่ หรือรถไม่มีกล่องนี้) ตัวเลขในวงเล็บคือจำนวนรายการที่อ่านได้ สถานะ: [Current] เกิดอยู่ตอนนี้, [Pending] เจอแต่ยังไม่ยืนยัน, [Past] เคยเกิด, [Aging] กำลังจะหายไป ถ้าไม่มีรหัสคือปกติ"</string>
+    <string name="ezs_ex_mod_sdm">"ควบคุมถุงลมนิรภัยและตัวดึงเข็มขัดนิรภัย
+
+ในรายการนี้: \"Not response\" แปลว่ากล่องไม่ตอบ (ดับรถอยู่ หรือรถไม่มีกล่องนี้) ตัวเลขในวงเล็บคือจำนวนรายการที่อ่านได้ สถานะ: [Current] เกิดอยู่ตอนนี้, [Pending] เจอแต่ยังไม่ยืนยัน, [Past] เคยเกิด, [Aging] กำลังจะหายไป ถ้าไม่มีรหัสคือปกติ"</string>
+    <string name="ezs_ex_mod_tbox">"เชื่อมต่อ 4G สำหรับแอป MG และบริการทางไกล
+
+ในรายการนี้: \"Not response\" แปลว่ากล่องไม่ตอบ (ดับรถอยู่ หรือรถไม่มีกล่องนี้) ตัวเลขในวงเล็บคือจำนวนรายการที่อ่านได้ สถานะ: [Current] เกิดอยู่ตอนนี้, [Pending] เจอแต่ยังไม่ยืนยัน, [Past] เคยเกิด, [Aging] กำลังจะหายไป ถ้าไม่มีรหัสคือปกติ"</string>
+    <string name="ezs_ex_mod_tc">"ควบคุมมอเตอร์ขับเคลื่อน
+
+ในรายการนี้: \"Not response\" แปลว่ากล่องไม่ตอบ (ดับรถอยู่ หรือรถไม่มีกล่องนี้) ตัวเลขในวงเล็บคือจำนวนรายการที่อ่านได้ สถานะ: [Current] เกิดอยู่ตอนนี้, [Pending] เจอแต่ยังไม่ยืนยัน, [Past] เคยเกิด, [Aging] กำลังจะหายไป ถ้าไม่มีรหัสคือปกติ"</string>
+    <string name="ezs_ex_mod_tpms">"ระบบตรวจวัดลมยาง
+
+ในรายการนี้: \"Not response\" แปลว่ากล่องไม่ตอบ (ดับรถอยู่ หรือรถไม่มีกล่องนี้) ตัวเลขในวงเล็บคือจำนวนรายการที่อ่านได้ สถานะ: [Current] เกิดอยู่ตอนนี้, [Pending] เจอแต่ยังไม่ยืนยัน, [Past] เคยเกิด, [Aging] กำลังจะหายไป ถ้าไม่มีรหัสคือปกติ"</string>
+    <string name="ezs_ex_mod_vcu">"กล่องควบคุมหลักของการขับและการชาร์จ ค่าสดส่วนใหญ่มาจากกล่องนี้
+
+ในรายการนี้: \"Not response\" แปลว่ากล่องไม่ตอบ (ดับรถอยู่ หรือรถไม่มีกล่องนี้) ตัวเลขในวงเล็บคือจำนวนรายการที่อ่านได้ สถานะ: [Current] เกิดอยู่ตอนนี้, [Pending] เจอแต่ยังไม่ยืนยัน, [Past] เคยเกิด, [Aging] กำลังจะหายไป ถ้าไม่มีรหัสคือปกติ"</string>
+    <string name="ezs_ex_motor_power_kw">แอปคำนวณจากรอบมอเตอร์ × แรงบิด ไม่ได้อ่านจากรถโดยตรง</string>
+    <string name="ezs_ex_motor_speed_rpm">รอบต่อนาทีของมอเตอร์ขับเคลื่อน ค่าติดลบได้เมื่อหมุนกลับทิศ</string>
+    <string name="ezs_ex_motor_temp">อุณหภูมิมอเตอร์ขับเคลื่อน สูงขึ้นตอนขับเร็วหรือขึ้นทางชันนาน ๆ ยังไม่มีเกณฑ์ที่เชื่อถือได้สำหรับรถรุ่นนี้ ถ้าหน้าปัดขึ้นไฟเตือนให้จอดพักรถ ถ้าขึ้น \"-\" แปลว่ารถไม่ส่งค่านี้มา</string>
+    <string name="ezs_ex_motor_temp_c">อุณหภูมิมอเตอร์ขับเคลื่อน สูงขึ้นตอนขับเร็วหรือขึ้นทางชันนาน ๆ ยังไม่มีเกณฑ์ที่เชื่อถือได้สำหรับรถรุ่นนี้ ถ้าหน้าปัดขึ้นไฟเตือนให้จอดพักรถ ถ้าขึ้น \"-\" แปลว่ารถไม่ส่งค่านี้มา</string>
+    <string name="ezs_ex_motor_torque_nm">แรงบิดที่มอเตอร์ส่งออก ค่าลบมักหมายถึงช่วงชะลอที่มอเตอร์เก็บพลังงานคืนเข้าแบต (regen)</string>
+    <string name="ezs_ex_none">ค่านี้ยังไม่มีคำอธิบาย</string>
+    <string name="ezs_ex_outdoor">อุณหภูมินอกรถจากเซนเซอร์ของรถ ใช้ดูว่าแบตร้อนเพราะอากาศหรือเพราะการใช้งาน</string>
+    <string name="ezs_ex_outside_temp_c">อุณหภูมินอกรถจากเซนเซอร์ของรถ ใช้ดูว่าแบตร้อนเพราะอากาศหรือเพราะการใช้งาน</string>
+    <string name="ezs_ex_plug">ตัวเลขดิบที่รถรายงานเรื่องสายชาร์จ ความหมายของแต่ละตัวเลขยังไม่ได้ยืนยัน</string>
+    <string name="ezs_ex_power">"กำลังไฟที่ไหลเข้าหรือออกจากแบตแรงสูง (แรงดัน × กระแส) ถ้าจอดเปิดรถแล้วค่าติดลบ แปลว่ารถกำลังใช้ไฟ
+
+ไม่มีช่วงปกติตายตัว ขึ้นกับการขับ แอร์ และการชาร์จ"</string>
+    <string name="ezs_ex_resistance_ohm">"ความต้านทานระหว่างระบบไฟแรงสูงกับตัวถังรถ ยิ่งสูงยิ่งปลอดภัย ค่าต่ำแปลว่ามีไฟรั่วลงตัวถัง
+
+ดี: เกิน 1,000 kΩ
+ควรตรวจ: 200–1,000 kΩ
+ต่ำ: ต่ำกว่าราว 200 kΩ (500 Ω ต่อโวลต์ที่ 400 V) ควรเข้าศูนย์
+
+8191 น่าจะเป็นค่าสูงสุดที่เซนเซอร์วัดได้ แปลว่าฉนวนดีมาก
+
+เกณฑ์ทั่วไปสำหรับรถไฟฟ้า ไม่ใช่ค่าจากผู้ผลิต MG"</string>
+    <string name="ezs_ex_soc" formatted="false">"พลังงานที่เหลือในแบตแรงสูง คิดเป็นเปอร์เซ็นต์ของความจุตอนนี้
+
+ใช้งานทั่วไป: 20–80%
+ควรระวัง: ต่ำกว่า 20% ควรชาร์จ
+ต่ำ: ต่ำกว่า 10% รถอาจจำกัดกำลัง
+
+เกณฑ์ทั่วไปสำหรับรถไฟฟ้า ไม่ใช่ค่าจากผู้ผลิต MG"</string>
+    <string name="ezs_ex_soh" formatted="false">"ความจุของแบตตอนนี้เทียบกับตอนรถใหม่ ยิ่งใกล้ 100% ยิ่งดี
+
+ดี: 80% ขึ้นไป
+เสื่อม: 70–80%
+ต่ำ: ต่ำกว่า 70%
+
+ประกันแบตหลายยี่ห้ออ้างอิงความจุราว 70% ให้ตรวจเงื่อนไขในสมุดรับประกันของรถคุณ
+
+เกณฑ์ทั่วไปสำหรับรถไฟฟ้า ไม่ใช่ค่าจากผู้ผลิต MG"</string>
+    <string name="ezs_ex_speed">ความเร็วรถที่กล่อง VCU คำนวณ</string>
+    <string name="ezs_ex_tire_p">"แรงดันลมยางจากเซนเซอร์ในล้อ
+
+เทียบกับค่าบนป้ายข้างประตูคนขับ
+ต่ำกว่าป้ายเกินราว 10%: ควรเติม
+ล้อซ้ายกับขวาต่างกันมาก: ควรตรวจรั่ว
+วัดตอนยางเย็นจะแม่นที่สุด"</string>
+    <string name="ezs_ex_tire_t">อุณหภูมิอากาศในยาง สูงขึ้นหลังขับ ทำให้ลมยางอ่านได้สูงขึ้นตาม</string>
+    <string name="ezs_ex_voltage">แรงดันรวมของแบตแรงสูงทั้งแพ็ก ขึ้นลงตามระดับแบตและโหลด ดูค่านี้อย่างเดียวบอกสุขภาพแบตไม่ได้ ให้ดูค่า \"เซลล์ต่างกัน\" แทน</string>
+    <string name="ezs_ex_voltage_v">แรงดันรวมของแบตแรงสูงทั้งแพ็ก ขึ้นลงตามระดับแบตและโหลด ดูค่านี้อย่างเดียวบอกสุขภาพแบตไม่ได้ ให้ดูค่า \"เซลล์ต่างกัน\" แทน</string>
+    <string name="ezs_ext_air_comp_kpa">แรงดันน้ำยาแอร์</string>
+    <string name="ezs_ext_air_comp_kw">กำลังไฟคอมแอร์</string>
+    <string name="ezs_ext_bat_coolant_temp_c">น้ำหล่อเย็นแบต</string>
+    <string name="ezs_ext_bat_soc">SoC จาก BMS</string>
+    <string name="ezs_ext_batt_temp">อุณหภูมิแบต</string>
+    <string name="ezs_ext_battery_a">กระแสแบต</string>
+    <string name="ezs_ext_battery_kw">กำลังไฟแบต</string>
+    <string name="ezs_ext_battery_temp_c">อุณหภูมิแบต</string>
+    <string name="ezs_ext_battery_v">แรงดันแบต</string>
+    <string name="ezs_ext_bms_voltage_v">แรงดันแบต (DCDC)</string>
+    <string name="ezs_ext_c_battery_temp_c">น้ำหล่อเย็นแบต</string>
+    <string name="ezs_ext_cell_diff">เซลล์ต่างกัน</string>
+    <string name="ezs_ext_cell_max">แรงดันเซลล์สูงสุด</string>
+    <string name="ezs_ext_cell_max_volt_v">แรงดันเซลล์สูงสุด</string>
+    <string name="ezs_ext_cell_min">แรงดันเซลล์ต่ำสุด</string>
+    <string name="ezs_ext_cell_min_volt_v">แรงดันเซลล์ต่ำสุด</string>
+    <string name="ezs_ext_cmu_c">อุณหภูมิรายโมดูล</string>
+    <string name="ezs_ext_cmu_v">แรงดันเซลล์รายโมดูล</string>
+    <string name="ezs_ext_comp_pressure">แรงดันน้ำยาแอร์</string>
+    <string name="ezs_ext_coolant">น้ำหล่อเย็นมอเตอร์</string>
+    <string name="ezs_ext_coolant_temp_c">น้ำหล่อเย็นมอเตอร์</string>
+    <string name="ezs_ext_current">กระแสแบต</string>
+    <string name="ezs_ext_current_a">กระแสแบต</string>
+    <string name="ezs_ext_dc_temp_c">อุณหภูมิ DCDC</string>
+    <string name="ezs_ext_drive_temp">อุณหภูมิชุดขับ</string>
+    <string name="ezs_ext_drive_temp_c">อุณหภูมิชุดขับ</string>
+    <string name="ezs_ext_drl">สถานะไฟ DRL</string>
+    <string name="ezs_ext_eff">อัตราสิ้นเปลือง</string>
+    <string name="ezs_ext_evap">อุณหภูมิคอยล์เย็น</string>
+    <string name="ezs_ext_hv_coolant">น้ำหล่อเย็นแบต</string>
+    <string name="ezs_ext_hv_current_a">กระแสขาเข้า HV</string>
+    <string name="ezs_ext_hv_voltage_v">แรงดันขาเข้า HV</string>
+    <string name="ezs_ext_insulation">ความต้านทานฉนวน</string>
+    <string name="ezs_ext_load">โหลด DCDC</string>
+    <string name="ezs_ext_lv_current_a">กระแส 12V</string>
+    <string name="ezs_ext_lv_output_w">กำลังที่ DCDC จ่าย</string>
+    <string name="ezs_ext_lv_setpoint_v">แรงดันเป้าหมาย 12V</string>
+    <string name="ezs_ext_lv_voltage_v">แรงดันระบบ 12V</string>
+    <string name="ezs_ext_max_min_volt_v">เซลล์ต่างกัน</string>
+    <string name="ezs_ext_mod_bcm">BCM — ระบบตัวถัง</string>
+    <string name="ezs_ext_mod_bms">BMS — ระบบจัดการแบต</string>
+    <string name="ezs_ext_mod_dcdc">DCDC — ตัวแปลงไฟ 12V</string>
+    <string name="ezs_ext_mod_epb">EPB — เบรกมือไฟฟ้า</string>
+    <string name="ezs_ext_mod_eps">EPS — พวงมาลัยไฟฟ้า</string>
+    <string name="ezs_ext_mod_escl">ESCL — ล็อกพวงมาลัย</string>
+    <string name="ezs_ext_mod_evcc">EVCC — ระบบชาร์จ</string>
+    <string name="ezs_ext_mod_fdr">FDR — เรดาร์หน้า</string>
+    <string name="ezs_ext_mod_ficm">FICM — เครื่องเสียง</string>
+    <string name="ezs_ext_mod_fvcm">FVCM — กล้องหน้า</string>
+    <string name="ezs_ext_mod_gw">GW — เกตเวย์</string>
+    <string name="ezs_ext_mod_hvac">HVAC — แอร์</string>
+    <string name="ezs_ext_mod_ipk">IPK — หน้าปัด</string>
+    <string name="ezs_ext_mod_peps">PEPS — กุญแจอัจฉริยะ</string>
+    <string name="ezs_ext_mod_rda">RDA — จุดอับสายตา</string>
+    <string name="ezs_ext_mod_scs_abs">SCS/ABS — เบรก</string>
+    <string name="ezs_ext_mod_scu">SCU — คันเกียร์</string>
+    <string name="ezs_ext_mod_sdm">SDM — ถุงลม</string>
+    <string name="ezs_ext_mod_tbox">TBOX — 4G</string>
+    <string name="ezs_ext_mod_tc">TC — อินเวอร์เตอร์มอเตอร์</string>
+    <string name="ezs_ext_mod_tpms">TPMS — ลมยาง</string>
+    <string name="ezs_ext_mod_vcu">VCU — กล่องควบคุมรถ</string>
+    <string name="ezs_ext_motor_power_kw">กำลังมอเตอร์</string>
+    <string name="ezs_ext_motor_speed_rpm">รอบมอเตอร์</string>
+    <string name="ezs_ext_motor_temp">อุณหภูมิมอเตอร์</string>
+    <string name="ezs_ext_motor_temp_c">อุณหภูมิมอเตอร์</string>
+    <string name="ezs_ext_motor_torque_nm">แรงบิดมอเตอร์</string>
+    <string name="ezs_ext_none">ยังไม่มีคำอธิบาย</string>
+    <string name="ezs_ext_outdoor">อุณหภูมิภายนอก</string>
+    <string name="ezs_ext_outside_temp_c">อุณหภูมิภายนอก</string>
+    <string name="ezs_ext_plug">สถานะปลั๊กชาร์จ</string>
+    <string name="ezs_ext_power">กำลังไฟแบต</string>
+    <string name="ezs_ext_resistance_ohm">ความต้านทานฉนวน</string>
+    <string name="ezs_ext_soc">แบตเตอรี่ (SoC)</string>
+    <string name="ezs_ext_soh">สุขภาพแบต (SoH)</string>
+    <string name="ezs_ext_speed">ความเร็ว</string>
+    <string name="ezs_ext_tire_p">ลมยาง</string>
+    <string name="ezs_ext_tire_t">อุณหภูมิยาง</string>
+    <string name="ezs_ext_voltage">แรงดันแบต</string>
+    <string name="ezs_ext_voltage_v">แรงดันแบต</string>
+    <string name="ezs_fw_sub">VIN และเวอร์ชันของแต่ละกล่อง</string>
+    <string name="ezs_history">ประวัติ</string>
+    <string name="ezs_history_empty">ยังไม่มีประวัติ แอปจะบันทึกรายการไว้ที่นี่ทุกครั้งก่อนลบรหัส</string>
+    <string name="ezs_history_title">ประวัติรหัสข้อผิดพลาด</string>
+    <string name="ezs_insulation">ฉนวน</string>
+    <string name="ezs_no_codes">ไม่มีรหัส</string>
+    <string name="ezs_reconnect">เชื่อมต่อใหม่</string>
+    <string name="ezs_scan">สแกน</string>
+    <string name="ezs_stream_sub">รวม · แบต · DCDC · ลมยาง</string>
+    <string name="ezs_tools">เครื่องมือ</string>
+    <string name="menu_drl_log">บันทึกไฟ DRL</string>
+    <string name="menu_language">ภาษา · Language</string>
+    <string name="menu_theme">โหมดมืด / สว่าง</string>
+    <string name="ezs_home_hv_batt">แบตเตอรี่แรงสูง (HV)</string>
+    <string name="ezs_home_power_dash">กำลังไฟ —</string>
+    <string name="ezs_home_cell_thermal">สมดุลเซลล์ &amp; อุณหภูมิแบต</string>
+    <string name="ezs_home_cell_min">เซลล์ต่ำสุด</string>
+    <string name="ezs_home_cell_max">เซลล์สูงสุด</string>
+    <string name="ezs_home_batt_temp">อุณหภูมิแบต</string>
+    <string name="ezs_home_tpms_title">ลมยาง 4 ล้อ</string>
+    <string name="ezs_home_tpms_unit">หน่วย psi</string>
+    <string name="ezs_home_wheel_fl">หน้าซ้าย</string>
+    <string name="ezs_home_wheel_rl">หลังซ้าย</string>
+    <string name="ezs_home_wheel_fr">หน้าขวา</string>
+    <string name="ezs_home_wheel_rr">หลังขวา</string>
+    <string name="ezs_home_trip_title">ทริปนี้</string>
+    <string name="ezs_trip_dist">ระยะทาง</string>
+    <string name="ezs_home_trip_wait">รอเริ่มขับ</string>
+    <string name="ezs_home_trip_hint">กดค้างเพื่อรีเซ็ตทริป</string>
+    <string name="ezs_home_mydash_sub">ขับขี่ · อุณหภูมิ · แอร์ &amp; ฉนวน · จัดหน้าเอง</string>
+    <string name="ezs_diag_hint">กดสแกนเพื่อตรวจทุกกล่อง · กดค้างที่รายการเพื่อดูคำอธิบาย</string>
+    <string name="ezs_stream_live">● อ่านสด</string>
+    <string name="ezs_tab_general">ทั่วไป</string>
+    <string name="ezs_tab_battery">แบตเตอรี่</string>
+    <string name="ezs_tab_dcdc">DCDC</string>
+    <string name="ezs_tab_tpms">ลมยาง</string>
+    <string name="ezs_fw_banner">รุ่นฮาร์ดแวร์และเฟิร์มแวร์กล่องควบคุม</string>
+    <string name="ezs_soh_latest">สุขภาพแบตเตอรี่ล่าสุด (SOH)</string>
+    <string name="ezs_soh_hint">กดค้างที่รายการเพื่อลบประวัติ</string>
+    <string name="ezs_drl_guard_title">ควรตั้งค่าพื้นหลังเพื่อให้ปิดไฟ DRL ต่อเนื่อง</string>
+    <string name="ezs_drl_fix_batt">ปิดประหยัดแบต →</string>
+    <string name="ezs_drl_fix_lock">ล็อกแอป (Recents) →</string>
+    <string name="menu_about">เกี่ยวกับ</string>
+    <string name="action_settings">ตั้งค่า</string>
+    <string name="bt_not_available">ไม่พบบลูทูธ</string>
+    <string name="device_connecting">กำลังเชื่อมต่อ…</string>
+    <string name="device_scanning">กำลังค้นหาอุปกรณ์…</string>
+    <string name="no_device_found">ไม่พบอุปกรณ์</string>
+    <string name="none_paired">ยังไม่มีอุปกรณ์ที่จับคู่</string>
+    <string name="scan_device_btn">ค้นหาอุปกรณ์</string>
+    <string name="stop_scan_btn">หยุดค้นหา</string>
+    <string name="sel_devices">เลือกอุปกรณ์ OBD</string>
+    <string name="title_paired_devices">อุปกรณ์ที่จับคู่แล้ว</string>
+    <string name="title_other_devices">อุปกรณ์อื่นที่พบ</string>
+</resources>
